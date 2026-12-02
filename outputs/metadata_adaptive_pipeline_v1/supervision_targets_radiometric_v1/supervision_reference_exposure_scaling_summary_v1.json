@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "stage": "supervision_reference_exposure_scaling",
+  "scenes_selected": 127,
+  "status_counts": {
+    "SCALED_APPROX_EXPOSURE_X_ISO": 61,
+    "IDENTITY_SAME_REFERENCE": 59,
+    "NEEDS_REVIEW_MISSING_REFERENCE_EXPOSURE_OR_ISO": 7
+  },
+  "split_counts": {
+    "train": 104,
+    "validation": 23
+  },
+  "test_scenes_read": 0,
+  "source_target_root": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\supervision_targets_v1",
+  "output_target_root": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\supervision_targets_radiometric_v1",
+  "summary_csv": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\supervision_targets_radiometric_v1\\supervision_reference_exposure_scaling_summary_v1.csv",
+  "summary_json": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\supervision_targets_radiometric_v1\\supervision_reference_exposure_scaling_summary_v1.json",
+  "interpretation": "Scaling uses the same approximate exposure_time_s x ISO convention as fusion. No image-fitted scale is used and no values are clipped. Unresolved metadata cases must be reviewed. Run the pair audit against this output root before training."
+}

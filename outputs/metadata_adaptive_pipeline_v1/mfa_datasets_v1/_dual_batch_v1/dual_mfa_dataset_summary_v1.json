@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-11-25T20:07:09.894536+00:00",
+  "manifest_scene_count": 153,
+  "selected_splits": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "eligible_scene_count": 150,
+  "excluded_or_not_selected_count": 3,
+  "official_dataset": {
+    "output_directory": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\alignment_official_v1",
+    "status_counts": {
+      "SUCCESS": 150,
+      "EXCLUDED": 3
+    },
+    "complete_scene_count": 150
+  },
+  "metadata_dataset": {
+    "output_directory": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\alignment_metadata_v1",
+    "status_counts": {
+      "SUCCESS": 150,
+      "EXCLUDED": 3
+    },
+    "complete_scene_count": 150
+  },
+  "both_datasets_complete_scene_count": 0,
+  "reference_selection_disagreement_count": 81,
+  "reference_selection_agreement_count": 69,
+  "ranking_audit_files_required_for_each_successful_scene": true,
+  "note": "The two datasets use identical alignment parameters and differ only in reference policy. The metadata selector is experimental; its NoiseProfile mean is a coarse proxy, not a validated physical noise estimate. Keep test split isolated from tuning and model selection.",
+  "batch_process_return_codes": {
+    "official": 0,
+    "metadata": 0
+  },
+  "dataset_manifest_csv": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\_dual_batch_v1\\mfa_dataset_manifest_v1.csv",
+  "summary_json": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\_dual_batch_v1\\dual_mfa_dataset_summary_v1.json"
+}

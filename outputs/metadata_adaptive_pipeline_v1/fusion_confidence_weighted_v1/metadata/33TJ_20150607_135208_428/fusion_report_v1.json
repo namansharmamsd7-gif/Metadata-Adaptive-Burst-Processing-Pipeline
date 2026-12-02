@@ -1,0 +1,150 @@
+{
+  "pipeline": "metadata_adaptive_pipeline_v1",
+  "stage": "confidence_weighted_raw_fusion",
+  "fusion_version": "1.0.0",
+  "scene_id": "33TJ_20150607_135208_428",
+  "split": "train",
+  "policy": "metadata",
+  "input_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\alignment_metadata_v1\\33TJ_20150607_135208_428\\aligned_burst_v1.npz",
+  "output_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150607_135208_428\\fused_raw_v1.npz",
+  "input_keys": [
+    "aligned_burst",
+    "valid_mask",
+    "confidence",
+    "selected_reference_index",
+    "official_reference_index"
+  ],
+  "input_shape": [
+    10,
+    1560,
+    2104,
+    4
+  ],
+  "output_shape": [
+    1560,
+    2104,
+    4
+  ],
+  "dtype": "float32",
+  "channel_order": [
+    "R",
+    "G_on_R_row",
+    "G_on_B_row",
+    "B"
+  ],
+  "selected_reference_index": 0,
+  "official_reference_index": 0,
+  "frames_in_burst": 10,
+  "fusion_method": "per-pixel confidence-weighted arithmetic mean",
+  "weight_definition": "valid_mask * (alignment_confidence ** confidence_power)",
+  "confidence_power": 1.0,
+  "minimum_confidence": 0.05,
+  "exposure_normalization": {
+    "method": "reference(exposure_time_s*iso_speed) / frame(exposure_time_s*iso_speed)",
+    "interpretation": "approximate linear exposure/gain normalization; not sensor-calibrated",
+    "frame_exposure_iso_products": [
+      0.023787999531999997,
+      0.023787999531999997,
+      0.023787999531999997,
+      0.023787999531999997,
+      0.023787999531999997,
+      0.023787999531999997,
+      0.023787999531999997,
+      0.023787999531999997,
+      0.023787999531999997,
+      0.023787999531999997
+    ],
+    "frame_scales_to_reference": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "scale_sources": [
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso"
+    ]
+  },
+  "statistics": {
+    "support_fraction": 0.999809276591596,
+    "mean_effective_frames_per_pixel": 9.969438552856445,
+    "max_effective_frames_per_pixel": 10.0,
+    "per_frame_valid_fraction": [
+      0.999809276591596,
+      0.9965087866822657,
+      0.9966440601540412,
+      0.9963360388027689,
+      0.9964895924734328,
+      0.9963104465243249,
+      0.9962763234863995,
+      0.9963506629618797,
+      0.9963820439699718,
+      0.9964298771570634
+    ],
+    "per_frame_mean_confidence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "per_frame_weight_sum": [
+      3281614.0,
+      3270781.0,
+      3271225.0,
+      3270214.0,
+      3270718.0,
+      3270130.0,
+      3270018.0,
+      3270262.0,
+      3270365.0,
+      3270522.0
+    ],
+    "per_frame_contribution_fraction": [
+      0.100306551726657,
+      0.09997542781176182,
+      0.0999889992156401,
+      0.09995809676221455,
+      0.0999735021395899,
+      0.09995552919931866,
+      0.09995210578212413,
+      0.0999595639410122,
+      0.09996271226218216,
+      0.09996751115949948
+    ]
+  },
+  "pixels_without_fusion_support": 626,
+  "pixels_without_fusion_support_fraction": 0.00019072340840401678,
+  "operations_not_performed": [
+    "demosaicing",
+    "denoising",
+    "super-resolution",
+    "tone mapping",
+    "gamma encoding",
+    "lens-shading correction"
+  ],
+  "warnings": [
+    "Exposure-time times ISO scaling is an approximation and requires validation against the HDR+ merged target.",
+    "Alignment confidence is not a calibrated probability; phase-correlation and dense-flow confidence have different meanings.",
+    "This is a first fusion implementation, not yet a validated final fusion algorithm."
+  ]
+}

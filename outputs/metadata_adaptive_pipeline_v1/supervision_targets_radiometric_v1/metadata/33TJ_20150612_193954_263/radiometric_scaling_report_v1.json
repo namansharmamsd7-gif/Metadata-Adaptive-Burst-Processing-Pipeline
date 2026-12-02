@@ -1,0 +1,120 @@
+{
+  "version": "1.0.0",
+  "stage": "supervision_reference_exposure_scaling",
+  "scene_id": "33TJ_20150612_193954_263",
+  "split": "validation",
+  "status": "IDENTITY_SAME_REFERENCE",
+  "source_target_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\supervision_targets_v1\\metadata\\33TJ_20150612_193954_263\\target_raw_aligned_v1.npz",
+  "fusion_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150612_193954_263\\fused_raw_v1.npz",
+  "output_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\supervision_targets_radiometric_v1\\metadata\\33TJ_20150612_193954_263\\target_raw_aligned_v1.npz",
+  "metadata_reference_index": 0,
+  "official_reference_index": 0,
+  "selected_reference_exposure_time_s": 0.001210266026,
+  "selected_reference_iso_speed": 40.0,
+  "official_reference_exposure_time_s": 0.001210266026,
+  "official_reference_iso_speed": 40.0,
+  "selected_reference_exposure_iso_product": 0.04841064104000001,
+  "official_reference_exposure_iso_product": 0.04841064104000001,
+  "target_scale_factor": 1.0,
+  "scale_source": "same_reference_no_conversion_needed",
+  "channel_order": [
+    "R",
+    "G_on_R_row",
+    "G_on_B_row",
+    "B"
+  ],
+  "valid_pixel_fraction": 0.9999990859900556,
+  "target_stats_before_scaling": {
+    "R": {
+      "min": 0.0,
+      "p01": 0.00026068821898661554,
+      "p50": 0.017661627382040024,
+      "p95": 0.18854275345802307,
+      "p99": 0.3108707070350647,
+      "max": 0.5860270857810974,
+      "mean": 0.05368412166767149,
+      "std": 0.06945900965431787
+    },
+    "G_on_R_row": {
+      "min": 0.0,
+      "p01": 0.0008472367189824581,
+      "p50": 0.038190823048353195,
+      "p95": 0.3919447362422943,
+      "p99": 0.5697992444038391,
+      "max": 0.9871610999107361,
+      "mean": 0.114417084893969,
+      "std": 0.13860651681495353
+    },
+    "G_on_B_row": {
+      "min": 0.0,
+      "p01": 0.0009124087519012392,
+      "p50": 0.03838634118437767,
+      "p95": 0.391032338142395,
+      "p99": 0.5734906196594238,
+      "max": 0.978428065776825,
+      "mean": 0.11447385431143976,
+      "std": 0.1384440527263518
+    },
+    "B": {
+      "min": 0.0,
+      "p01": 0.0007168925949372351,
+      "p50": 0.028023982420563698,
+      "p95": 0.2859098017215729,
+      "p99": 0.35173356533050537,
+      "max": 0.5716241002082825,
+      "mean": 0.08536343380630762,
+      "std": 0.09791224383975844
+    }
+  },
+  "target_stats_after_scaling": {
+    "R": {
+      "min": 0.0,
+      "p01": 0.00026068821898661554,
+      "p50": 0.017661627382040024,
+      "p95": 0.18854275345802307,
+      "p99": 0.3108707070350647,
+      "max": 0.5860270857810974,
+      "mean": 0.05368412166767149,
+      "std": 0.06945900965431787
+    },
+    "G_on_R_row": {
+      "min": 0.0,
+      "p01": 0.0008472367189824581,
+      "p50": 0.038190823048353195,
+      "p95": 0.3919447362422943,
+      "p99": 0.5697992444038391,
+      "max": 0.9871610999107361,
+      "mean": 0.114417084893969,
+      "std": 0.13860651681495353
+    },
+    "G_on_B_row": {
+      "min": 0.0,
+      "p01": 0.0009124087519012392,
+      "p50": 0.03838634118437767,
+      "p95": 0.391032338142395,
+      "p99": 0.5734906196594238,
+      "max": 0.978428065776825,
+      "mean": 0.11447385431143976,
+      "std": 0.1384440527263518
+    },
+    "B": {
+      "min": 0.0,
+      "p01": 0.0007168925949372351,
+      "p50": 0.028023982420563698,
+      "p95": 0.2859098017215729,
+      "p99": 0.35173356533050537,
+      "max": 0.5716241002082825,
+      "mean": 0.08536343380630762,
+      "std": 0.09791224383975844
+    }
+  },
+  "target_fraction_at_or_above_0_999_before_scaling": {
+    "R": 0.0,
+    "G_on_R_row": 0.0,
+    "G_on_B_row": 0.0,
+    "B": 0.0
+  },
+  "clipping_applied": false,
+  "interpretation": "The target has been mapped to the metadata-selected reference exposure/gain domain using the same approximate exposure_time_s x ISO convention used by the fusion stage. This is not absolute radiometric calibration; post-scaling pair audit and visual QA are required.",
+  "warning": "Do not treat SCALED_APPROX_EXPOSURE_X_ISO or IDENTITY_SAME_REFERENCE as automatic ground-truth approval. Missing-metadata scenes remain unresolved."
+}

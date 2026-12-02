@@ -1,0 +1,150 @@
+{
+  "pipeline": "metadata_adaptive_pipeline_v1",
+  "stage": "confidence_weighted_raw_fusion",
+  "fusion_version": "1.0.0",
+  "scene_id": "c1b1_20141007_235657_307",
+  "split": "train",
+  "policy": "official",
+  "input_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\alignment_official_v1\\c1b1_20141007_235657_307\\aligned_burst_v1.npz",
+  "output_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20141007_235657_307\\fused_raw_v1.npz",
+  "input_keys": [
+    "aligned_burst",
+    "valid_mask",
+    "confidence",
+    "selected_reference_index",
+    "official_reference_index"
+  ],
+  "input_shape": [
+    10,
+    1232,
+    1640,
+    4
+  ],
+  "output_shape": [
+    1232,
+    1640,
+    4
+  ],
+  "dtype": "float32",
+  "channel_order": [
+    "R",
+    "G_on_R_row",
+    "G_on_B_row",
+    "B"
+  ],
+  "selected_reference_index": 0,
+  "official_reference_index": 0,
+  "frames_in_burst": 10,
+  "fusion_method": "per-pixel confidence-weighted arithmetic mean",
+  "weight_definition": "valid_mask * (alignment_confidence ** confidence_power)",
+  "confidence_power": 1.0,
+  "minimum_confidence": 0.05,
+  "exposure_normalization": {
+    "method": "reference(exposure_time_s*iso_speed) / frame(exposure_time_s*iso_speed)",
+    "interpretation": "approximate linear exposure/gain normalization; not sensor-calibrated",
+    "frame_exposure_iso_products": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "frame_scales_to_reference": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "scale_sources": [
+      "unity_fallback_missing_metadata",
+      "unity_fallback_missing_metadata",
+      "unity_fallback_missing_metadata",
+      "unity_fallback_missing_metadata",
+      "unity_fallback_missing_metadata",
+      "unity_fallback_missing_metadata",
+      "unity_fallback_missing_metadata",
+      "unity_fallback_missing_metadata",
+      "unity_fallback_missing_metadata",
+      "unity_fallback_missing_metadata"
+    ]
+  },
+  "statistics": {
+    "support_fraction": 0.9956584573962622,
+    "mean_effective_frames_per_pixel": 9.989075660705566,
+    "max_effective_frames_per_pixel": 10.0,
+    "per_frame_valid_fraction": [
+      0.9956584573962622,
+      0.9944765600253405,
+      0.9944409249287298,
+      0.9944587424770351,
+      0.9944166732657587,
+      0.9944429046563192,
+      0.9944532982261641,
+      0.9944523083623693,
+      0.9944513184985746,
+      0.9944567627494457
+    ],
+    "per_frame_mean_confidence": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "per_frame_weight_sum": [
+      2011708.0,
+      2009320.0,
+      2009248.0,
+      2009284.0,
+      2009199.0,
+      2009252.0,
+      2009273.0,
+      2009271.0,
+      2009269.0,
+      2009280.0
+    ],
+    "per_frame_contribution_fraction": [
+      0.1001093599714637,
+      0.09999052505525724,
+      0.09998694209295955,
+      0.0999887335741084,
+      0.09998450368806253,
+      0.09998714114642054,
+      0.0999881861770907,
+      0.09998808665036021,
+      0.09998798712362972,
+      0.09998853452064742
+    ]
+  },
+  "pixels_without_fusion_support": 8772,
+  "pixels_without_fusion_support_fraction": 0.004341542603737726,
+  "operations_not_performed": [
+    "demosaicing",
+    "denoising",
+    "super-resolution",
+    "tone mapping",
+    "gamma encoding",
+    "lens-shading correction"
+  ],
+  "warnings": [
+    "Exposure-time times ISO scaling is an approximation and requires validation against the HDR+ merged target.",
+    "Alignment confidence is not a calibrated probability; phase-correlation and dense-flow confidence have different meanings.",
+    "This is a first fusion implementation, not yet a validated final fusion algorithm."
+  ]
+}

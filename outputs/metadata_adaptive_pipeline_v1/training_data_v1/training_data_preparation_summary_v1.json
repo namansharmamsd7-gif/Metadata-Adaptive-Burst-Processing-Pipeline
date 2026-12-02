@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "expected_scene_counts": {
+    "train": 104,
+    "validation": 23
+  },
+  "selected_scene_counts": {
+    "train": 104,
+    "validation": 23
+  },
+  "scenes_processed": 127,
+  "success": 127,
+  "skipped_existing": 0,
+  "failed": 0,
+  "test_scene_image_npz_files_accessed": 0,
+  "metadata_numeric_dim": 39,
+  "raw_feature_count": 33,
+  "active_missingness_feature_count": 6,
+  "target_conversion": "OpenCV bilinear Bayer demosaic to linear camera-native RGB; no WB/color matrix/tone/gamma/SR",
+  "mask_policy": "3x3 erosion in packed coordinates then 2x repeat to RGB resolution",
+  "output_root": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\training_data_v1",
+  "failures": []
+}

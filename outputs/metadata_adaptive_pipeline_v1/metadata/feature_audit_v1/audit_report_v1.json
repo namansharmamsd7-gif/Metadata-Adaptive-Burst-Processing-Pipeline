@@ -1,0 +1,98 @@
+{
+  "script": "audit_metadata_features_v1.py",
+  "script_version": "1.0",
+  "generated_at_utc": "2026-11-25T13:43:40.993260+00:00",
+  "metadata_csv": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\metadata\\run_002\\metadata_vector_candidates.csv",
+  "split_manifest": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\evaluation\\scene_split_manifest_v1.csv",
+  "schema_json": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\metadata\\run_002\\metadata_feature_schema.json",
+  "output_dir": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\metadata\\feature_audit_v1",
+  "status": "completed_diagnostic_review_not_schema_approval",
+  "input_checks": {
+    "metadata_rows": 1355,
+    "metadata_scenes": 153,
+    "duplicate_frame_ids": 0,
+    "manifest_scene_counts": {
+      "train": 107,
+      "validation": 23,
+      "test": 23
+    },
+    "metadata_scenes_missing_from_manifest": [],
+    "manifest_scenes_missing_from_metadata": [],
+    "missingness_mask_columns_present": 33,
+    "missingness_mask_mismatches": {},
+    "cfa_indicator_validation": {
+      "binary": true,
+      "complete": true,
+      "exactly_one_active_per_frame": true
+    },
+    "feature_count": 33
+  },
+  "split_frame_counts": {
+    "train": 953,
+    "test": 206,
+    "validation": 196
+  },
+  "meaningful_missingness_indicators": [
+    "missing__log10_exposure_time_s",
+    "missing__log10_iso",
+    "missing__aperture_f_number",
+    "missing__log10_focal_length_mm",
+    "missing__log10_noise_shot_mean",
+    "missing__log1p_noise_read_mean"
+  ],
+  "constant_or_absent_missingness_indicators": [
+    "missing__as_shot_neutral_0",
+    "missing__as_shot_neutral_1",
+    "missing__as_shot_neutral_2",
+    "missing__black_level_norm_slot0",
+    "missing__black_level_norm_slot1",
+    "missing__black_level_norm_slot2",
+    "missing__black_level_norm_slot3",
+    "missing__lens_map_plane0_mean",
+    "missing__lens_map_plane0_std",
+    "missing__lens_map_plane1_mean",
+    "missing__lens_map_plane1_std",
+    "missing__lens_map_plane2_mean",
+    "missing__lens_map_plane2_std",
+    "missing__lens_map_plane3_mean",
+    "missing__lens_map_plane3_std",
+    "missing__rgb2rgb_0",
+    "missing__rgb2rgb_1",
+    "missing__rgb2rgb_2",
+    "missing__rgb2rgb_3",
+    "missing__rgb2rgb_4",
+    "missing__rgb2rgb_5",
+    "missing__rgb2rgb_6",
+    "missing__rgb2rgb_7",
+    "missing__rgb2rgb_8",
+    "missing__cfa_2310",
+    "missing__cfa_0132",
+    "missing__frame_position"
+  ],
+  "outlier_flagged_feature_value_pairs": 3275,
+  "outlier_policy": "review_only_no_clipping_no_row_removal",
+  "histograms": {
+    "created": true,
+    "histograms_created": 33,
+    "directory": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\metadata\\feature_audit_v1\\histograms"
+  },
+  "outputs": [
+    "metadata_with_split_v1.csv",
+    "feature_summary_all_v1.csv",
+    "feature_summary_by_split_v1.csv",
+    "missingness_summary_v1.csv",
+    "missingness_patterns_by_split_v1.csv",
+    "outlier_summary_train_fences_v1.csv",
+    "outlier_records_train_fences_v1.csv",
+    "low_cardinality_value_counts_v1.csv",
+    "correlation_matrix_train_only_v1.csv",
+    "preprocessing_candidate_train_only_v1.json"
+  ],
+  "important_notes": [
+    "All imputation, scaling, IQR fences, and robust outlier reference values are fit on train frames only.",
+    "Validation and test rows are only evaluated against train-derived statistics.",
+    "Outlier flags do not mean data errors; inspect source metadata before taking action.",
+    "The preprocessing JSON is a proposal and does not approve training or freeze the schema.",
+    "Source candidate CSV and scene split manifest are read-only inputs."
+  ]
+}

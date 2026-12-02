@@ -1,0 +1,15 @@
+{
+  "scene_id": "0006_20160722_115157_431",
+  "reference_index": 0,
+  "non_reference_frames": 6,
+  "mae_improved_frames": 6,
+  "ncc_improved_frames": 6,
+  "mean_before_mae": 0.025509500746381326,
+  "mean_after_mae": 0.016374882814588054,
+  "mean_before_ncc": 0.9264461534569587,
+  "mean_after_ncc": 0.9718211168161885,
+  "mean_abs_residual_translation_packed_px": 0.13634261559130323,
+  "qa_csv": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\evaluation\\alignment_qa_0006_v1\\alignment_qa_metrics_v1.csv",
+  "overlay_directory": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\evaluation\\alignment_qa_0006_v1\\overlays",
+  "interpretation": "Metrics are diagnostic, not a substitute for visual review; scene motion and occlusion can affect global scores."
+}

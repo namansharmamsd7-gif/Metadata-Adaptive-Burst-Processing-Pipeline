@@ -1,0 +1,133 @@
+{
+  "scenes_found": 150,
+  "scenes_passed": 143,
+  "scenes_failed": 7,
+  "expected_channel_order": [
+    "R",
+    "G_on_R_row",
+    "G_on_B_row",
+    "B"
+  ],
+  "issues": [
+    {
+      "scene_id": "0382_20150912_130914_161",
+      "status": "FAIL",
+      "issues": [
+        "Black levels vary within scene"
+      ],
+      "frame_count": 8,
+      "burst_shape": "(8, 1512, 2016, 4)",
+      "dtype": "float16",
+      "selected_reference": 3,
+      "official_reference": 3,
+      "cfa_patterns": "['MISSING']",
+      "black_levels": "[(52.0, 51.0, 51.0, 51.0), (52.0, 51.0, 52.0, 51.0)]",
+      "white_levels": "[1023.0]",
+      "packed_shapes": "[(1512, 2016, 4)]",
+      "channel_order": "['R', 'G_on_R_row', 'G_on_B_row', 'B']"
+    },
+    {
+      "scene_id": "0382_20150912_131056_666",
+      "status": "FAIL",
+      "issues": [
+        "Black levels vary within scene"
+      ],
+      "frame_count": 8,
+      "burst_shape": "(8, 1512, 2016, 4)",
+      "dtype": "float16",
+      "selected_reference": 0,
+      "official_reference": 0,
+      "cfa_patterns": "['MISSING']",
+      "black_levels": "[(52.0, 51.0, 51.0, 51.0), (52.0, 51.0, 52.0, 51.0)]",
+      "white_levels": "[1023.0]",
+      "packed_shapes": "[(1512, 2016, 4)]",
+      "channel_order": "['R', 'G_on_R_row', 'G_on_B_row', 'B']"
+    },
+    {
+      "scene_id": "0382_20150924_093447_259",
+      "status": "FAIL",
+      "issues": [
+        "Black levels vary within scene"
+      ],
+      "frame_count": 8,
+      "burst_shape": "(8, 1512, 2016, 4)",
+      "dtype": "float16",
+      "selected_reference": 0,
+      "official_reference": 0,
+      "cfa_patterns": "['MISSING']",
+      "black_levels": "[(50.0, 49.0, 50.0, 49.0), (50.0, 49.0, 50.0, 50.0)]",
+      "white_levels": "[1023.0]",
+      "packed_shapes": "[(1512, 2016, 4)]",
+      "channel_order": "['R', 'G_on_R_row', 'G_on_B_row', 'B']"
+    },
+    {
+      "scene_id": "0919_20150906_172244_696",
+      "status": "FAIL",
+      "issues": [
+        "Black levels vary within scene"
+      ],
+      "frame_count": 10,
+      "burst_shape": "(10, 1512, 2016, 4)",
+      "dtype": "float16",
+      "selected_reference": 0,
+      "official_reference": 0,
+      "cfa_patterns": "['MISSING']",
+      "black_levels": "[(51.0, 51.0, 51.0, 51.0), (51.0, 51.0, 52.0, 51.0), (52.0, 51.0, 51.0, 51.0)]",
+      "white_levels": "[1023.0]",
+      "packed_shapes": "[(1512, 2016, 4)]",
+      "channel_order": "['R', 'G_on_R_row', 'G_on_B_row', 'B']"
+    },
+    {
+      "scene_id": "0919_20150910_144305_624",
+      "status": "FAIL",
+      "issues": [
+        "Black levels vary within scene"
+      ],
+      "frame_count": 8,
+      "burst_shape": "(8, 1512, 2016, 4)",
+      "dtype": "float16",
+      "selected_reference": 2,
+      "official_reference": 2,
+      "cfa_patterns": "['MISSING']",
+      "black_levels": "[(52.0, 52.0, 52.0, 51.0), (52.0, 52.0, 52.0, 52.0)]",
+      "white_levels": "[1023.0]",
+      "packed_shapes": "[(1512, 2016, 4)]",
+      "channel_order": "['R', 'G_on_R_row', 'G_on_B_row', 'B']"
+    },
+    {
+      "scene_id": "5066_20160504_181920_148",
+      "status": "FAIL",
+      "issues": [
+        "Black levels vary within scene"
+      ],
+      "frame_count": 7,
+      "burst_shape": "(7, 1512, 2016, 4)",
+      "dtype": "float16",
+      "selected_reference": 0,
+      "official_reference": 0,
+      "cfa_patterns": "['MISSING']",
+      "black_levels": "[(52.0, 51.0, 52.0, 51.0), (52.0, 52.0, 52.0, 51.0)]",
+      "white_levels": "[1023.0]",
+      "packed_shapes": "[(1512, 2016, 4)]",
+      "channel_order": "['R', 'G_on_R_row', 'G_on_B_row', 'B']"
+    },
+    {
+      "scene_id": "5066_20160721_183005_439",
+      "status": "FAIL",
+      "issues": [
+        "Black levels vary within scene"
+      ],
+      "frame_count": 5,
+      "burst_shape": "(5, 1512, 2016, 4)",
+      "dtype": "float16",
+      "selected_reference": 3,
+      "official_reference": 3,
+      "cfa_patterns": "['MISSING']",
+      "black_levels": "[(52.0, 52.0, 52.0, 51.0), (52.0, 52.0, 52.0, 52.0)]",
+      "white_levels": "[1023.0]",
+      "packed_shapes": "[(1512, 2016, 4)]",
+      "channel_order": "['R', 'G_on_R_row', 'G_on_B_row', 'B']"
+    }
+  ],
+  "audit_csv": "outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\fusion_compatibility_audit_v1\\fusion_compatibility_audit_v1.csv"
+}

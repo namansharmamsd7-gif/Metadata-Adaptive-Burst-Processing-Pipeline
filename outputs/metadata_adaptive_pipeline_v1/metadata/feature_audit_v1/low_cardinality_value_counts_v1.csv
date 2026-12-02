@@ -1,0 +1,16 @@
+feature,value,all_frame_count,train_frame_count,validation_frame_count,test_frame_count
+aperture_f_number,2.0,1063,765,140,158
+aperture_f_number,2.400000056661667,188,110,30,48
+log10_focal_length_mm,0.5322446202798663,8,0,0,8
+log10_focal_length_mm,0.5820633490910286,702,496,86,120
+log10_focal_length_mm,0.5987905058854189,180,110,30,40
+log10_focal_length_mm,0.6693168876611955,117,77,18,22
+log10_focal_length_mm,0.6693168932785496,219,169,34,16
+log10_focal_length_mm,0.6693181292989944,25,23,2,0
+as_shot_neutral_1,0.9921875002310117,40,30,10,0
+as_shot_neutral_1,1.0,1098,742,178,178
+as_shot_neutral_1,1.0078125035197445,217,181,8,28
+cfa_2310,0.0,536,371,89,76
+cfa_2310,1.0,819,582,107,130
+cfa_0132,0.0,819,582,107,130
+cfa_0132,1.0,536,371,89,76

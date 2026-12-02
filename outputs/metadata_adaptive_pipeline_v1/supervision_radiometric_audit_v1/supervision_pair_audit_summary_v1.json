@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "status": "DIAGNOSTIC_ONLY_REQUIRES_REVIEW",
+  "scenes_expected": 127,
+  "scenes_successful": 127,
+  "scenes_failed": 0,
+  "split_counts_expected": {
+    "train": 104,
+    "validation": 23
+  },
+  "test_scenes_read": 0,
+  "mean_joint_valid_coverage": 0.9938831760438519,
+  "median_channel_correlation_across_scenes": 0.9934810509771151,
+  "median_channel_slope_across_scenes": 0.9992838257485117,
+  "interpretation": "Correlation and OLS slope/intercept are diagnostics only. Do not apply a fitted scale, claim target compatibility, or start training solely from this report. Review per-scene and per-channel distributions, saturation, black offsets, and representative visual pairs.",
+  "outputs": [
+    "supervision_pair_channel_audit_v1.csv",
+    "supervision_pair_scene_audit_v1.csv"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "pipeline": "metadata_adaptive_pipeline_v1",
+  "stage": "confidence_weighted_raw_fusion",
+  "fusion_version": "1.0.0",
+  "scene_id": "5066_20151225_161522_927",
+  "split": "train",
+  "policy": "official",
+  "input_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\alignment_official_v1\\5066_20151225_161522_927\\aligned_burst_v1.npz",
+  "output_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5066_20151225_161522_927\\fused_raw_v1.npz",
+  "input_keys": [
+    "aligned_burst",
+    "valid_mask",
+    "confidence",
+    "selected_reference_index",
+    "official_reference_index"
+  ],
+  "input_shape": [
+    8,
+    1512,
+    2016,
+    4
+  ],
+  "output_shape": [
+    1512,
+    2016,
+    4
+  ],
+  "dtype": "float32",
+  "channel_order": [
+    "R",
+    "G_on_R_row",
+    "G_on_B_row",
+    "B"
+  ],
+  "selected_reference_index": 1,
+  "official_reference_index": 1,
+  "frames_in_burst": 8,
+  "fusion_method": "per-pixel confidence-weighted arithmetic mean",
+  "weight_definition": "valid_mask * (alignment_confidence ** confidence_power)",
+  "confidence_power": 1.0,
+  "minimum_confidence": 0.05,
+  "exposure_normalization": {
+    "method": "reference(exposure_time_s*iso_speed) / frame(exposure_time_s*iso_speed)",
+    "interpretation": "approximate linear exposure/gain normalization; not sensor-calibrated",
+    "frame_exposure_iso_products": [
+      0.00742217526,
+      0.00742217526,
+      0.00742217526,
+      0.00742217526,
+      0.00742217526,
+      0.00742217526,
+      0.00742217526,
+      0.00742217526
+    ],
+    "frame_scales_to_reference": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "scale_sources": [
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso"
+    ]
+  },
+  "statistics": {
+    "support_fraction": 0.9951118564709834,
+    "mean_effective_frames_per_pixel": 7.977232456207275,
+    "max_effective_frames_per_pixel": 7.990930080413818,
+    "per_frame_valid_fraction": [
+      0.9950019552574116,
+      0.9951118564709834,
+      0.9950121252204586,
+      0.9950177022969682,
+      0.9931890773284623,
+      0.9918745275888133,
+      0.9906869383555892,
+      0.9913368318006215
+    ],
+    "per_frame_mean_confidence": [
+      0.9897460341453552,
+      1.0,
+      0.99560546875,
+      0.9912108778953552,
+      0.97314453125,
+      0.9467774033546448,
+      0.9204102158546448,
+      0.9135741591453552
+    ],
+    "per_frame_weight_sum": [
+      3001857.3432617188,
+      3033292.0,
+      3019659.439453125,
+      3006347.7294921875,
+      2946127.9213867188,
+      2862509.34375,
+      2779458.271484375,
+      2760624.8706054688
+    ],
+    "per_frame_contribution_fraction": [
+      0.12823037701534185,
+      0.12957317163346244,
+      0.12899082937708098,
+      0.12842219289912127,
+      0.125849782616371,
+      0.12227784680805827,
+      0.11873015313365537,
+      0.11792564651690883
+    ]
+  },
+  "pixels_without_fusion_support": 14900,
+  "pixels_without_fusion_support_fraction": 0.004888143529016545,
+  "operations_not_performed": [
+    "demosaicing",
+    "denoising",
+    "super-resolution",
+    "tone mapping",
+    "gamma encoding",
+    "lens-shading correction"
+  ],
+  "warnings": [
+    "Exposure-time times ISO scaling is an approximation and requires validation against the HDR+ merged target.",
+    "Alignment confidence is not a calibrated probability; phase-correlation and dense-flow confidence have different meanings.",
+    "This is a first fusion implementation, not yet a validated final fusion algorithm."
+  ]
+}

@@ -1,0 +1,4 @@
+﻿scene,cfa_pattern,canonical_order,packed_shape,roundtrip_exact,max_error,status
+0006_20160722_115157_431,"[[2, 3], [1, 0]]","['R', 'G_on_R_row', 'G_on_B_row', 'B']","(1518, 2024, 4)",True,0,PASS
+0030_20151121_161242_822,"[[0, 1], [3, 2]]","['R', 'G_on_R_row', 'G_on_B_row', 'B']","(1512, 2016, 4)",True,0,PASS
+9bf4_20150824_210544_967,"[[0, 1], [3, 2]]","['R', 'G_on_R_row', 'G_on_B_row', 'B']","(1514, 2040, 4)",True,0,PASS

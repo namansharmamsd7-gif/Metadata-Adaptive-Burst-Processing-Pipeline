@@ -1,0 +1,30 @@
+{
+  "dataset_root": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset",
+  "dng_count": 1355,
+  "tag_summary": {
+    "ExposureTime": {
+      "absent_from_inspected_ifds": 142,
+      "present_with_positive_value": 1213
+    },
+    "ISOSpeedRatings": {
+      "absent_from_inspected_ifds": 142,
+      "present_with_positive_value": 1069,
+      "present_but_zero": 144
+    },
+    "FNumber": {
+      "absent_from_inspected_ifds": 142,
+      "present_with_positive_value": 1213
+    },
+    "FocalLength": {
+      "absent_from_inspected_ifds": 142,
+      "present_with_positive_value": 1213
+    },
+    "NoiseProfile": {
+      "present_with_positive_value": 469,
+      "absent_from_inspected_ifds": 886
+    }
+  },
+  "ifd_scan_errors": 0,
+  "rawpy_errors": 0,
+  "note": "A tag absent from the inspected IFD tree is not necessarily absent from every possible external metadata source."
+}

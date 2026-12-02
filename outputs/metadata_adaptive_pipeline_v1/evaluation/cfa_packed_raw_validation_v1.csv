@@ -1,0 +1,4 @@
+﻿scene,filename,raw_shape,packed_shape,cfa_pattern,packed_channel_labels,roundtrip_exact,roundtrip_max_error,roundtrip_mismatch_count,zero_pixel_count,invalid_mask_preserved,synthetic_max_channel_rmse,synthetic_all_channels_preserved,status
+0006_20160722_115157_431,payload_N000.dng,"(3036, 4048)","(1518, 2024, 4)","[[2, 3], [1, 0]]","['B', 'G', 'G', 'R']",True,0,0,0,True,0.00332251307554543,True,PASS
+0030_20151121_161242_822,payload_N000.dng,"(3024, 4032)","(1512, 2016, 4)","[[0, 1], [3, 2]]","['R', 'G', 'G', 'B']",True,0,0,0,True,0.00332251307554543,True,PASS
+9bf4_20150824_210544_967,payload_N000.dng,"(3028, 4080)","(1514, 2040, 4)","[[0, 1], [3, 2]]","['R', 'G', 'G', 'B']",True,0,0,23962,True,0.00332251307554543,True,PASS

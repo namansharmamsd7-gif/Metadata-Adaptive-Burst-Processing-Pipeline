@@ -1,0 +1,170 @@
+{
+  "run_timestamp_local": "2026-11-25T18:41:35+05:30",
+  "script": "extract_metadata_v2.py",
+  "dataset_root": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset",
+  "output_dir": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\metadata\\run_002",
+  "scene_count": 153,
+  "frame_record_count": 1355,
+  "lens_maps_present": 1355,
+  "lens_maps_missing": 0,
+  "noise_profile_frames_present": 469,
+  "noise_profile_parse_errors": 0,
+  "cfa_plane_color_frames_present": 142,
+  "rawpy_metadata_errors": 0,
+  "dng_cfa_pattern_counts": {
+    "2,1,1,0": 819,
+    "0,1,1,2": 536
+  },
+  "canonical_cfa_pattern_counts": {
+    "2,3,1,0": 819,
+    "0,1,3,2": 536
+  },
+  "dng_version_counts": {
+    "1.3.0.0": 142,
+    "1.4.0.0": 1213
+  },
+  "feature_missing_counts": {
+    "log10_exposure_time_s": 104,
+    "log10_iso": 144,
+    "aperture_f_number": 104,
+    "log10_focal_length_mm": 104,
+    "as_shot_neutral_0": 0,
+    "as_shot_neutral_1": 0,
+    "as_shot_neutral_2": 0,
+    "black_level_norm_slot0": 0,
+    "black_level_norm_slot1": 0,
+    "black_level_norm_slot2": 0,
+    "black_level_norm_slot3": 0,
+    "log10_noise_shot_mean": 886,
+    "log1p_noise_read_mean": 886,
+    "lens_map_plane0_mean": 0,
+    "lens_map_plane0_std": 0,
+    "lens_map_plane1_mean": 0,
+    "lens_map_plane1_std": 0,
+    "lens_map_plane2_mean": 0,
+    "lens_map_plane2_std": 0,
+    "lens_map_plane3_mean": 0,
+    "lens_map_plane3_std": 0,
+    "rgb2rgb_0": 0,
+    "rgb2rgb_1": 0,
+    "rgb2rgb_2": 0,
+    "rgb2rgb_3": 0,
+    "rgb2rgb_4": 0,
+    "rgb2rgb_5": 0,
+    "rgb2rgb_6": 0,
+    "rgb2rgb_7": 0,
+    "rgb2rgb_8": 0,
+    "cfa_2310": 0,
+    "cfa_0132": 0,
+    "frame_position": 0
+  },
+  "checks": {
+    "scene_count_matches_audit_153": {
+      "passed": true,
+      "observed": 153,
+      "expected": 153
+    },
+    "raw_frame_count_matches_audit_1355": {
+      "passed": true,
+      "observed": 1355,
+      "expected": 1355
+    },
+    "lens_map_count_matches_audit_1355": {
+      "passed": true,
+      "observed_present": 1355,
+      "observed_missing": 0,
+      "expected_present": 1355
+    },
+    "no_duplicate_frame_ids": {
+      "passed": true,
+      "duplicates": []
+    },
+    "contiguous_frame_indices_per_scene": {
+      "passed": true,
+      "problem_scenes": []
+    },
+    "lens_map_indices_match_raw_frames": {
+      "passed": true,
+      "problem_scenes": []
+    },
+    "reference_indices_valid": {
+      "passed": true,
+      "valid": 153,
+      "invalid": []
+    },
+    "as_shot_neutral_has_three_decoded_values": {
+      "passed": true,
+      "bad_count": 0,
+      "expected_values_per_frame": 3
+    },
+    "black_level_has_four_decoded_values": {
+      "passed": true,
+      "bad_count": 0,
+      "expected_values_per_frame": 4
+    },
+    "white_level_is_1023_for_all_frames": {
+      "passed": true,
+      "unique_values": [
+        1023.0
+      ],
+      "missing": 0
+    },
+    "dng_cfa_pattern_counts_match_audit": {
+      "passed": true,
+      "observed": {
+        "2,1,1,0": 819,
+        "0,1,1,2": 536
+      },
+      "expected": {
+        "2,1,1,0": 819,
+        "0,1,1,2": 536
+      }
+    },
+    "canonical_cfa_pattern_counts_match_audit": {
+      "passed": true,
+      "observed": {
+        "2,3,1,0": 819,
+        "0,1,3,2": 536
+      },
+      "expected": {
+        "2,3,1,0": 819,
+        "0,1,3,2": 536
+      }
+    },
+    "cfa_plane_color_presence_matches_audit": {
+      "passed": true,
+      "observed": 142,
+      "expected": 142
+    },
+    "dng_version_counts_match_audit": {
+      "passed": true,
+      "observed": {
+        "1.3.0.0": 142,
+        "1.4.0.0": 1213
+      },
+      "expected": {
+        "1.4.0.0": 1213,
+        "1.3.0.0": 142
+      }
+    },
+    "noise_profile_presence_matches_audit": {
+      "passed": true,
+      "observed_present": 469,
+      "expected_present": 469
+    },
+    "noise_profile_values_parse_cleanly": {
+      "passed": true,
+      "parse_errors": 0
+    },
+    "no_frame_extraction_errors": {
+      "passed": true,
+      "count": 0
+    },
+    "rawpy_metadata_audit": {
+      "passed": true,
+      "errors": 0
+    }
+  },
+  "all_checks_passed": true,
+  "warning": "Candidate vectors are not approved for training until feature distributions, missingness, outliers, and train-only transforms are reviewed."
+}

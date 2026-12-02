@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "same_raw_patch_different_numeric_metadata": {
+    "mean_abs_change": 0.0006050329538993537,
+    "max_abs_change": 0.002349853515625
+  },
+  "same_raw_patch_different_camera_cfa_ids": {
+    "mean_abs_change": 0.00014715504948981106,
+    "max_abs_change": 0.000335693359375
+  },
+  "same_raw_patch_different_all_metadata": {
+    "mean_abs_change": 0.0004938149941153824,
+    "max_abs_change": 0.002197265625
+  },
+  "note": "Sensitivity is a diagnostic, not proof of improved reconstruction quality. Compare across ablations and against shuffled-metadata validation."
+}

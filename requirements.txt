@@ -1,0 +1,17 @@
+﻿# Dependencies identified from the 31 pipeline Python files
+
+basicsr==1.4.2
+opencv-python==5.0.0.93
+matplotlib==3.11.2
+numpy==2.4.6
+pandas==3.1.1
+rawpy==0.27.1
+realesrgan==0.3.0
+scikit-image==0.26.0
+tifffile==2026.3.3
+tqdm==4.70.1
+
+# CUDA 13.0 development environment
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130

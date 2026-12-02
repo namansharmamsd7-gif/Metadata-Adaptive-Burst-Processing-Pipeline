@@ -1,0 +1,144 @@
+{
+  "pipeline": "metadata_adaptive_pipeline_v1",
+  "stage": "ma_nafnet_linear_rgb_inference",
+  "scene_id": "0047_20160609_133132_746",
+  "manifest_split": "test",
+  "is_held_out_test_scene": true,
+  "checkpoint": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\training_runs\\ma_nafnet_full_v1\\checkpoint_best.pt",
+  "checkpoint_epoch": 47,
+  "checkpoint_validation_metrics": {
+    "val_charbonnier": 0.006105508193444542,
+    "val_mae": 0.005780645937193185,
+    "val_rmse": 0.013861959772594485,
+    "mag_abs_deviation_from_one": 0.22129755434782608,
+    "ffn_mag_abs_deviation_from_one": 0.191162109375,
+    "router_channel_mean": 0.38563454151153564,
+    "router_spatial_mean": 0.6143655180931091
+  },
+  "model_source": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\metadata_adaptive_pipeline_v1\\scripts\\ma_nafnet_v1.py",
+  "model_config": {
+    "in_channels": 4,
+    "out_channels": 3,
+    "width": 16,
+    "middle_blocks": 2,
+    "encoder_blocks": [
+      1,
+      1
+    ],
+    "decoder_blocks": [
+      1,
+      1
+    ],
+    "metadata_numeric_dim": 39,
+    "camera_vocab_size": 9,
+    "cfa_vocab_size": 3,
+    "metadata_hidden_dim": 128,
+    "enable_mag": true,
+    "enable_spatial_attention": true,
+    "enable_adaptive_router": true,
+    "dropout": 0.0
+  },
+  "device": "cuda",
+  "amp_enabled": true,
+  "tiling": {
+    "model_patch_packed_pixels": 64,
+    "stride_packed_pixels": 32,
+    "overlap_fraction": 0.5,
+    "blend": "raised-cosine overlap-add with 0.05 edge floor",
+    "border_padding": "reflect padding of 32 packed pixels on each side, plus bottom/right divisibility padding; cropped after blending",
+    "reason": "Keeps patch size equal to training because the model contains global adaptive-average channel pooling."
+  },
+  "input": {
+    "fusion_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0047_20160609_133132_746\\fused_raw_v1.npz",
+    "fusion_report": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0047_20160609_133132_746\\fusion_report_v1.json",
+    "fusion_policy": "metadata",
+    "fusion_method": "per-pixel confidence-weighted arithmetic mean",
+    "fusion_support_fraction": 0.9950231608055117,
+    "input_shape_packed": [
+      1518,
+      2024,
+      4
+    ],
+    "input_dtype_source": "float32",
+    "input_dtype_model": "float32 after float16 storage parity quantization"
+  },
+  "metadata": {
+    "selected_reference_index": 0,
+    "selected_frame_id": "0047_20160609_133132_746_N000",
+    "camera_model": "marlin",
+    "camera_id": 7,
+    "cfa_pattern": "[[2, 3], [1, 0]]",
+    "cfa_id": 2,
+    "metadata_numeric_dim": 39,
+    "metadata_feature_order": [
+      "log10_exposure_time_s",
+      "log10_iso",
+      "aperture_f_number",
+      "log10_focal_length_mm",
+      "as_shot_neutral_0",
+      "as_shot_neutral_1",
+      "as_shot_neutral_2",
+      "black_level_norm_slot0",
+      "black_level_norm_slot1",
+      "black_level_norm_slot2",
+      "black_level_norm_slot3",
+      "log10_noise_shot_mean",
+      "log1p_noise_read_mean",
+      "lens_map_plane0_mean",
+      "lens_map_plane0_std",
+      "lens_map_plane1_mean",
+      "lens_map_plane1_std",
+      "lens_map_plane2_mean",
+      "lens_map_plane2_std",
+      "lens_map_plane3_mean",
+      "lens_map_plane3_std",
+      "rgb2rgb_0",
+      "rgb2rgb_1",
+      "rgb2rgb_2",
+      "rgb2rgb_3",
+      "rgb2rgb_4",
+      "rgb2rgb_5",
+      "rgb2rgb_6",
+      "rgb2rgb_7",
+      "rgb2rgb_8",
+      "cfa_2310",
+      "cfa_0132",
+      "frame_position",
+      "missing__log10_exposure_time_s",
+      "missing__log10_iso",
+      "missing__aperture_f_number",
+      "missing__log10_focal_length_mm",
+      "missing__log10_noise_shot_mean",
+      "missing__log1p_noise_read_mean"
+    ]
+  },
+  "output": {
+    "path": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\inference_v1\\0047_20160609_133132_746\\ma_nafnet_linear_rgb_v1.npy",
+    "shape_hwc": [
+      3036,
+      4048,
+      3
+    ],
+    "dtype": "float32",
+    "representation": "linear_camera_native_RGB",
+    "value_min": -0.15196441113948822,
+    "value_max": 1.2153517007827759,
+    "fraction_below_zero": 0.018711100305339005,
+    "fraction_above_one": 0.0008273304882473124,
+    "clipped": false
+  },
+  "postprocessing": {
+    "white_balance": false,
+    "color_matrix": false,
+    "tone_mapping": false,
+    "gamma_encoding": false,
+    "jpeg_encoding": false,
+    "clipping": false
+  },
+  "notes": [
+    "Fused RAW was quantized through float16 before float32 inference to match training archive storage.",
+    "Metadata numeric normalization and categorical IDs reuse train-only preprocessing statistics/vocabularies.",
+    "A non-test scene is permitted only when --allow-non-test-scene is explicitly supplied; such output is not held-out evaluation.",
+    "The .npy is linear RGB data, not a DNG file."
+  ]
+}

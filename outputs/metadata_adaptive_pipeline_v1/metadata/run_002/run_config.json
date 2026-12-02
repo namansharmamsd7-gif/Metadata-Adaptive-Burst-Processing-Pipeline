@@ -1,0 +1,12 @@
+{
+  "script": "extract_metadata_v2.py",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "numpy_version": "2.4.6",
+  "tifffile_version": "2026.3.3",
+  "rawpy_version": "0.27.1",
+  "dataset_root": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset",
+  "output_dir": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\metadata\\run_002",
+  "source_data_modified": false,
+  "old_pipeline_outputs_modified": false,
+  "previous_run_overwritten": false
+}

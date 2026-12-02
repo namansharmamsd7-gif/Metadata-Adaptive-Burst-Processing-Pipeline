@@ -1,0 +1,85 @@
+{
+  "baseline": {
+    "scene_id": "0272_20160521_145117_858",
+    "merged_dng_path": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset\\results_20171023\\0272_20160521_145117_858\\merged.dng",
+    "reference_release": "results_20171023 (manifest-selected)",
+    "checkpoint_epoch": 47,
+    "height": 3024,
+    "width": 4032,
+    "registration_method": "identity_same_reference",
+    "metadata_reference_index": 0,
+    "official_reference_index": 0,
+    "exposure_scale_factor": 1.0,
+    "exposure_scale_status": "IDENTITY_SAME_REFERENCE",
+    "valid_fraction": 0.9976864974384816,
+    "linear_mae": 0.003951591248789428,
+    "linear_mse": 9.399777269773803e-05,
+    "linear_rmse": 0.00969524484980849,
+    "linear_psnr_db": 40.26882437001813,
+    "linear_ssim": 0.9756225919877816,
+    "display_mae": 0.0057230761033528355,
+    "display_mse": 0.00016104183526510638,
+    "display_rmse": 0.01269022597376053,
+    "display_psnr_db": 37.93061288784039,
+    "display_ssim": 0.9573884880919195
+  },
+  "reference_processing": {
+    "scene_id": "0272_20160521_145117_858",
+    "merged_dng": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset\\results_20171023\\0272_20160521_145117_858\\merged.dng",
+    "reference_release": "results_20171023 (manifest-selected)",
+    "metadata_reference_index": 0,
+    "official_reference_index": 0,
+    "registration_method": "identity_same_reference",
+    "flow_statistics": {
+      "method": "identity_same_reference",
+      "flow_scale": 0.5,
+      "fb_consistent_fraction": 1.0,
+      "fb_error_median": 0.0
+    },
+    "valid_fraction_packed": 1.0,
+    "valid_pixels_fullres": 12164560,
+    "valid_fraction_fullres": 0.9976864974384816,
+    "metadata_reference_valid_fraction": 1.0,
+    "official_reference_valid_fraction_diagnostic": 1.0,
+    "target_valid_fraction_after_warp": 1.0,
+    "exposure_scale_factor": 1.0,
+    "exposure_scale_status": "IDENTITY_SAME_REFERENCE",
+    "selected_reference_exposure_iso_product": 0.018840953706,
+    "official_reference_exposure_iso_product": 0.018840953706,
+    "cfa_tile_labels_row_major": [
+      [
+        "R",
+        "G"
+      ],
+      [
+        "G",
+        "B"
+      ]
+    ],
+    "opencv_bayer_code": "COLOR_BayerRG2BGR",
+    "reference_rgb_shape": [
+      3024,
+      4032,
+      3
+    ],
+    "registration_report_exists": true
+  },
+  "linear_metrics": {
+    "mae": 0.003951591248789428,
+    "mse": 9.399777269773803e-05,
+    "rmse": 0.00969524484980849,
+    "psnr_db": 40.26882437001813,
+    "ssim": 0.9756225919877816,
+    "valid_pixels": 12164560,
+    "ssim_valid_centers": 12094180
+  },
+  "display_metrics": {
+    "mae": 0.0057230761033528355,
+    "mse": 0.00016104183526510638,
+    "rmse": 0.01269022597376053,
+    "psnr_db": 37.93061288784039,
+    "ssim": 0.9573884880919195,
+    "valid_pixels": 12164560,
+    "ssim_valid_centers": 12094180
+  }
+}

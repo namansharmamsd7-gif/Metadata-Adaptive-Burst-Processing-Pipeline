@@ -1,0 +1,103 @@
+{
+  "pipeline": "metadata_adaptive_pipeline_v1",
+  "processor_version": "1.0.0",
+  "inventory_path": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\metadata\\exiftool_full_inventory_v1.json",
+  "run002_sidecar_path": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\metadata\\run_002\\frame_metadata.csv",
+  "split_manifest_path": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\evaluation\\scene_split_manifest_v1.csv",
+  "record_count": 1355,
+  "unique_frame_count": 1355,
+  "unique_scene_count": 153,
+  "expected_record_count": 1355,
+  "camera_scalar_summary": {
+    "exposure_time_s": {
+      "statuses": {
+        "valid_exif_fallback": 142,
+        "valid_ifd0": 1106,
+        "present_but_zero_or_invalid": 104,
+        "valid_ifd0_preferred_conflict": 3
+      },
+      "valid_positive": 1251,
+      "invalid_or_zero": 104,
+      "absent": 0
+    },
+    "aperture_f_number": {
+      "statuses": {
+        "valid_exif_fallback": 142,
+        "valid_ifd0": 1106,
+        "present_but_zero_or_invalid": 104,
+        "valid_both_groups_agree": 3
+      },
+      "valid_positive": 1251,
+      "invalid_or_zero": 104,
+      "absent": 0
+    },
+    "iso_speed": {
+      "statuses": {
+        "valid_exif_fallback": 142,
+        "valid_ifd0": 1066,
+        "present_but_zero_or_invalid": 144,
+        "valid_both_groups_agree": 3
+      },
+      "valid_positive": 1211,
+      "invalid_or_zero": 144,
+      "absent": 0
+    },
+    "focal_length_mm": {
+      "statuses": {
+        "valid_exif_fallback": 142,
+        "valid_ifd0": 1106,
+        "present_but_zero_or_invalid": 104,
+        "valid_both_groups_agree": 3
+      },
+      "valid_positive": 1251,
+      "invalid_or_zero": 104,
+      "absent": 0
+    }
+  },
+  "noise_profile": {
+    "valid_six_coefficient_frames": 469,
+    "absent_frames": 886,
+    "present_but_invalid_frames": 0,
+    "coefficient_length_counts": {
+      "6": 469
+    },
+    "coefficient_interpretation": "alternating shot/read coefficients; original vector preserved"
+  },
+  "run002_sidecar": {
+    "records_in_file": 1355,
+    "matched_frames": 1355,
+    "unmatched_inventory_frames": 0
+  },
+  "scene_split_manifest": {
+    "scenes_in_file": 153,
+    "matched_scenes": 1355,
+    "unmatched_scenes": -1202
+  },
+  "distinct_group_tag_pairs": 233,
+  "distinct_tag_names": 219,
+  "group_counts": {
+    "Composite": 9438,
+    "ExifIFD": 2029,
+    "ExifTool": 1865,
+    "File": 5420,
+    "IFD0": 62879,
+    "System": 9485,
+    "XMP-crs": 306,
+    "XMP-dc": 3,
+    "XMP-exifEX": 3,
+    "XMP-photoshop": 3,
+    "XMP-x": 3,
+    "XMP-xmp": 15,
+    "XMP-xmpMM": 24
+  },
+  "conflict_rows": 459,
+  "camera_scalar_resolution_policy": "Prefer positive IFD0 value; fallback to positive ExifIFD when IFD0 is absent/invalid; preserve both source values and flag disagreement; zero is invalid for exposure/FNumber/ISO/focal length, not treated as absence.",
+  "feature_policy": "No normalization and no final neural-network vector generated. Run_002 is supplemental only for lens-map/rgb2rgb/canonical-CFA and independent RAWpy cross-checks.",
+  "outputs": [
+    "canonical_frame_metadata_v1.csv",
+    "canonical_frame_metadata_v1.jsonl",
+    "metadata_conflicts_v1.csv",
+    "metadata_tag_catalogue_v1.csv",
+    "metadata_processing_report_v1.json"
+  ]
+}

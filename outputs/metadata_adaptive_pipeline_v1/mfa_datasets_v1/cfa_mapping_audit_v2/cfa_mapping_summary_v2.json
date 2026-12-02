@@ -1,0 +1,18 @@
+{
+  "scenes_found": 150,
+  "scenes_passed": 150,
+  "scenes_failed": 0,
+  "frames_checked": 1326,
+  "channel_order_expected": [
+    "R",
+    "G_on_R_row",
+    "G_on_B_row",
+    "B"
+  ],
+  "cfa_tile_patterns_found": {
+    "BGGR": 810,
+    "RGGB": 516
+  },
+  "issues": [],
+  "audit_csv": "outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\cfa_mapping_audit_v2\\cfa_mapping_audit_v2.csv"
+}

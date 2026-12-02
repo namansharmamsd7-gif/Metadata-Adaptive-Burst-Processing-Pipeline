@@ -1,0 +1,150 @@
+{
+  "pipeline": "metadata_adaptive_pipeline_v1",
+  "stage": "confidence_weighted_raw_fusion",
+  "fusion_version": "1.0.0",
+  "scene_id": "33TJ_20150606_190715_559",
+  "split": "train",
+  "policy": "official",
+  "input_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\alignment_official_v1\\33TJ_20150606_190715_559\\aligned_burst_v1.npz",
+  "output_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150606_190715_559\\fused_raw_v1.npz",
+  "input_keys": [
+    "aligned_burst",
+    "valid_mask",
+    "confidence",
+    "selected_reference_index",
+    "official_reference_index"
+  ],
+  "input_shape": [
+    10,
+    1560,
+    2104,
+    4
+  ],
+  "output_shape": [
+    1560,
+    2104,
+    4
+  ],
+  "dtype": "float32",
+  "channel_order": [
+    "R",
+    "G_on_R_row",
+    "G_on_B_row",
+    "B"
+  ],
+  "selected_reference_index": 0,
+  "official_reference_index": 0,
+  "frames_in_burst": 10,
+  "fusion_method": "per-pixel confidence-weighted arithmetic mean",
+  "weight_definition": "valid_mask * (alignment_confidence ** confidence_power)",
+  "confidence_power": 1.0,
+  "minimum_confidence": 0.05,
+  "exposure_normalization": {
+    "method": "reference(exposure_time_s*iso_speed) / frame(exposure_time_s*iso_speed)",
+    "interpretation": "approximate linear exposure/gain normalization; not sensor-calibrated",
+    "frame_exposure_iso_products": [
+      0.18154000868000003,
+      0.18154000868000003,
+      0.18154000868000003,
+      0.18154000868000003,
+      0.18154000868000003,
+      0.18154000868000003,
+      0.18154000868000003,
+      0.18154000868000003,
+      0.18154000868000003,
+      0.18154000868000003
+    ],
+    "frame_scales_to_reference": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "scale_sources": [
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso",
+      "exposure_time_x_iso"
+    ]
+  },
+  "statistics": {
+    "support_fraction": 1.0,
+    "mean_effective_frames_per_pixel": 7.449347019195557,
+    "max_effective_frames_per_pixel": 7.456218242645264,
+    "per_frame_valid_fraction": [
+      1.0,
+      1.0,
+      0.9988839938578532,
+      0.9988839938578532,
+      0.9984090133567319,
+      0.9984090133567319,
+      0.9988839938578532,
+      0.9988839938578532,
+      0.9988839938578532,
+      0.9988839938578532
+    ],
+    "per_frame_mean_confidence": [
+      1.0,
+      0.9287108778953552,
+      0.822265625,
+      0.7060546278953552,
+      0.5849609375,
+      0.3105469048023224,
+      0.2296142429113388,
+      0.230224609375,
+      0.2100830227136612,
+      0.207763671875
+    ],
+    "per_frame_weight_sum": [
+      3282240.0,
+      3048252.1875,
+      2695861.166015625,
+      2314854.6591796875,
+      1916927.521484375,
+      1017667.69921875,
+      752808.0245361328,
+      754809.1091308594,
+      688773.3175048828,
+      681169.1960449219
+    ],
+    "per_frame_contribution_fraction": [
+      0.19134673607990954,
+      0.17770580665233784,
+      0.15716225353468027,
+      0.13495048611113283,
+      0.11175228640738818,
+      0.05932759111443981,
+      0.043886906012282303,
+      0.04400356445463287,
+      0.040153835857064245,
+      0.0397105337761321
+    ]
+  },
+  "pixels_without_fusion_support": 0,
+  "pixels_without_fusion_support_fraction": 0.0,
+  "operations_not_performed": [
+    "demosaicing",
+    "denoising",
+    "super-resolution",
+    "tone mapping",
+    "gamma encoding",
+    "lens-shading correction"
+  ],
+  "warnings": [
+    "Exposure-time times ISO scaling is an approximation and requires validation against the HDR+ merged target.",
+    "Alignment confidence is not a calibrated probability; phase-correlation and dense-flow confidence have different meanings.",
+    "This is a first fusion implementation, not yet a validated final fusion algorithm."
+  ]
+}

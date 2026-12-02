@@ -1,0 +1,4774 @@
+{
+  "pipeline": "metadata_adaptive_pipeline_v1",
+  "fusion_version": "1.0.0",
+  "scene_count_requested": 150,
+  "policy_count": 2,
+  "jobs_requested": 300,
+  "success_count": 296,
+  "skipped_count": 4,
+  "failed_count": 0,
+  "policies": [
+    "official",
+    "metadata"
+  ],
+  "scene_filter": null,
+  "summary_csv": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\fusion_batch_summary_v1.csv",
+  "results": [
+    {
+      "scene_id": "0006_20160722_115157_431",
+      "policy": "official",
+      "status": "SKIPPED_EXISTS"
+    },
+    {
+      "scene_id": "0006_20160727_185921_651",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 4,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9999996745249365,
+      "mean_effective_frames": 3.98933482170105,
+      "no_support_fraction": 3.2547506340254236e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0006_20160727_185921_651\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0006_20160727_200154_366",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.996675272227343,
+      "mean_effective_frames": 6.9616875648498535,
+      "no_support_fraction": 0.00332472777265697,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0006_20160727_200154_366\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0009_20160702_154921_383",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9993510027235754,
+      "mean_effective_frames": 6.994054794311523,
+      "no_support_fraction": 0.0006489972764246694,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0009_20160702_154921_383\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0030_20151121_161242_822",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 5,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 4.992938041687012,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0030_20151121_161242_822\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0030_20151214_101221_477",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999996719366759,
+      "mean_effective_frames": 7.945601940155029,
+      "no_support_fraction": 3.280633240950701e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0030_20151214_101221_477\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0039_20141005_130438_317",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999972579701667,
+      "mean_effective_frames": 9.885090827941895,
+      "no_support_fraction": 2.742029833284586e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0039_20141005_130438_317\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0039_20141006_110442_472",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 6,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999975626401482,
+      "mean_effective_frames": 5.6380205154418945,
+      "no_support_fraction": 2.4373598518085212e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0039_20141006_110442_472\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0039_20141007_135645_851",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9568008433265087,
+      "mean_effective_frames": 9.872682571411133,
+      "no_support_fraction": 0.04319915667349127,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0039_20141007_135645_851\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0039_20141009_180342_102",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.928936004638672,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0039_20141009_180342_102\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0043_20160825_193900_964",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 3,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 2.9955708980560303,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0043_20160825_193900_964\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0043_20160917_113940_016",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9999990235748097,
+      "mean_effective_frames": 6.98657751083374,
+      "no_support_fraction": 9.76425190207627e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0043_20160917_113940_016\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0043_20161103_114437_266",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 3,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 2.9990429878234863,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0043_20161103_114437_266\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0047_20160609_110125_873",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9990525420904351,
+      "mean_effective_frames": 6.990886211395264,
+      "no_support_fraction": 0.0009474579095648008,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0047_20160609_110125_873\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0047_20160609_133132_746",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9950505007108376,
+      "mean_effective_frames": 6.987391948699951,
+      "no_support_fraction": 0.004949499289162462,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0047_20160609_133132_746\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0127_20161018_111029_303",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9994245600879043,
+      "mean_effective_frames": 6.992529392242432,
+      "no_support_fraction": 0.0005754399120956948,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0127_20161018_111029_303\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0132_20160917_175200_202",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 3,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9999941414488588,
+      "mean_effective_frames": 2.9930930137634277,
+      "no_support_fraction": 5.858551141245762e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0132_20160917_175200_202\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0155_20160816_115629_383",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9999990235748097,
+      "mean_effective_frames": 6.759110927581787,
+      "no_support_fraction": 9.76425190207627e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0155_20160816_115629_383\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0155_20160923_180141_698",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 3,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 2.9952337741851807,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0155_20160923_180141_698\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0218_20141031_195419_627",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999405893536122,
+      "mean_effective_frames": 9.973085403442383,
+      "no_support_fraction": 5.94106463878327e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0218_20141031_195419_627\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0218_20141102_112123_601",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9998909281466316,
+      "mean_effective_frames": 9.62271499633789,
+      "no_support_fraction": 0.00010907185336843131,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0218_20141102_112123_601\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0218_20150328_182248_937",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999951252802964,
+      "mean_effective_frames": 8.838907241821289,
+      "no_support_fraction": 4.8747197036170424e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0218_20150328_182248_937\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0272_20160515_130708_549",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 3,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999996719366759,
+      "mean_effective_frames": 2.9914090633392334,
+      "no_support_fraction": 3.280633240950701e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0272_20160515_130708_549\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0272_20160521_145117_858",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 2,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 1.9985358715057373,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0272_20160521_145117_858\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0382_20150912_125455_388",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999845810237675,
+      "mean_effective_frames": 7.969618797302246,
+      "no_support_fraction": 1.5418976232468294e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0382_20150912_125455_388\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0382_20150912_130914_161",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999891739103048,
+      "mean_effective_frames": 7.9916253089904785,
+      "no_support_fraction": 1.0826089695137313e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0382_20150912_130914_161\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0382_20150912_131056_666",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9998766481901402,
+      "mean_effective_frames": 7.985596179962158,
+      "no_support_fraction": 0.00012335180985974635,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0382_20150912_131056_666\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0382_20150913_115214_654",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9995748299319728,
+      "mean_effective_frames": 7.935993671417236,
+      "no_support_fraction": 0.00042517006802721087,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0382_20150913_115214_654\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0382_20150924_093447_259",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9990997942386831,
+      "mean_effective_frames": 7.988780498504639,
+      "no_support_fraction": 0.0009002057613168725,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0382_20150924_093447_259\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_131451_875",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9982875094482238,
+      "mean_effective_frames": 7.989388465881348,
+      "no_support_fraction": 0.001712490551776266,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0543_20150918_131451_875\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_143723_450",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9931237927269674,
+      "mean_effective_frames": 7.966004371643066,
+      "no_support_fraction": 0.00687620727303267,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0543_20150918_143723_450\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_175650_498",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 8,
+      "shape": [
+        1224,
+        1632,
+        4
+      ],
+      "support_fraction": 0.9999994993912598,
+      "mean_effective_frames": 7.975020885467529,
+      "no_support_fraction": 5.006087402281174e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0543_20150918_175650_498\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_185854_904",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9998838655832704,
+      "mean_effective_frames": 7.984916687011719,
+      "no_support_fraction": 0.00011613441672965482,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0543_20150918_185854_904\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_191324_709",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.991477012634277,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0543_20150918_191324_709\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_192012_043",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.988478183746338,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0543_20150918_192012_043\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150905_181412_593",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999934387335181,
+      "mean_effective_frames": 9.977294921875,
+      "no_support_fraction": 6.561266481901402e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0919_20150905_181412_593\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150906_130312_427",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9994705057949106,
+      "mean_effective_frames": 9.98110580444336,
+      "no_support_fraction": 0.0005294942050894432,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0919_20150906_130312_427\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150906_172244_696",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.999944557298228,
+      "mean_effective_frames": 9.981276512145996,
+      "no_support_fraction": 5.544270177206685e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0919_20150906_172244_696\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150906_192348_560",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9987090708196859,
+      "mean_effective_frames": 9.985746383666992,
+      "no_support_fraction": 0.001290929180314101,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0919_20150906_192348_560\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150906_193146_584",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.933876991271973,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0919_20150906_193146_584\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150910_131720_137",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999970474300831,
+      "mean_effective_frames": 7.988559722900391,
+      "no_support_fraction": 2.9525699168556312e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0919_20150910_131720_137\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150910_144305_624",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999330750818846,
+      "mean_effective_frames": 7.99650764465332,
+      "no_support_fraction": 6.692491811539431e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\0919_20150910_144305_624\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150606_190715_559",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.449347019195557,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150606_190715_559\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150606_224837_294",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9989211635955932,
+      "mean_effective_frames": 9.802120208740234,
+      "no_support_fraction": 0.0010788364044067467,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150606_224837_294\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150607_135208_428",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.999809276591596,
+      "mean_effective_frames": 9.969438552856445,
+      "no_support_fraction": 0.00019072340840401678,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150607_135208_428\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150612_193954_263",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999990859900556,
+      "mean_effective_frames": 9.935086250305176,
+      "no_support_fraction": 9.140099444281954e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150612_193954_263\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150612_201525_012",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9994247830749732,
+      "mean_effective_frames": 9.8483304977417,
+      "no_support_fraction": 0.0005752169250268109,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150612_201525_012\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150612_205903_877",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9997745442137077,
+      "mean_effective_frames": 9.981039047241211,
+      "no_support_fraction": 0.0002254557862922882,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150612_205903_877\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150613_161602_882",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9977777371551135,
+      "mean_effective_frames": 9.959772109985352,
+      "no_support_fraction": 0.002222262844886419,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150613_161602_882\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150615_050210_628",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9986993638490786,
+      "mean_effective_frames": 9.818461418151855,
+      "no_support_fraction": 0.001300636150921322,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150615_050210_628\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150615_151529_869",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.98226547241211,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150615_151529_869\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150615_190619_266",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999984766500927,
+      "mean_effective_frames": 9.9913911819458,
+      "no_support_fraction": 1.5233499073803256e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150615_190619_266\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150625_053111_880",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999990859900556,
+      "mean_effective_frames": 9.867663383483887,
+      "no_support_fraction": 9.140099444281954e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150625_053111_880\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150626_104554_024",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9951947450521595,
+      "mean_effective_frames": 9.956753730773926,
+      "no_support_fraction": 0.004805254947840499,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150626_104554_024\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150626_164139_926",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999990859900556,
+      "mean_effective_frames": 9.983769416809082,
+      "no_support_fraction": 9.140099444281954e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150626_164139_926\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150722_171315_319",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.999498208540509,
+      "mean_effective_frames": 9.286266326904297,
+      "no_support_fraction": 0.0005017914594910792,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150722_171315_319\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150723_184246_613",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9935720727308179,
+      "mean_effective_frames": 9.735396385192871,
+      "no_support_fraction": 0.006427927269182022,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150723_184246_613\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150729_181237_134",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.999554572487082,
+      "mean_effective_frames": 9.90043830871582,
+      "no_support_fraction": 0.0004454275129180072,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150729_181237_134\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150731_214303_007",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9985646997172662,
+      "mean_effective_frames": 9.922818183898926,
+      "no_support_fraction": 0.001435300282733743,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150731_214303_007\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150810_140637_256",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999844618309447,
+      "mean_effective_frames": 9.636991500854492,
+      "no_support_fraction": 1.553816905527932e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150810_140637_256\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150810_194922_367",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9992035926684215,
+      "mean_effective_frames": 9.91956901550293,
+      "no_support_fraction": 0.0007964073315784343,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150810_194922_367\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150817_213745_517",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9969983913424978,
+      "mean_effective_frames": 9.975797653198242,
+      "no_support_fraction": 0.0030016086575021935,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150817_213745_517\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150819_114528_402",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999996953300185,
+      "mean_effective_frames": 9.891782760620117,
+      "no_support_fraction": 3.0466998147606515e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150819_114528_402\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150820_174443_599",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9967613580969095,
+      "mean_effective_frames": 9.682116508483887,
+      "no_support_fraction": 0.0032386419030905724,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150820_174443_599\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150820_190702_015",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9998357828799844,
+      "mean_effective_frames": 9.065807342529297,
+      "no_support_fraction": 0.0001642171200155991,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150820_190702_015\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150822_185205_562",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.984376907348633,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\33TJ_20150822_185205_562\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150918_130425_235",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999934387335181,
+      "mean_effective_frames": 7.819291114807129,
+      "no_support_fraction": 6.561266481901402e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4742_20150918_130425_235\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150918_185419_875",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9981385686990846,
+      "mean_effective_frames": 7.991106033325195,
+      "no_support_fraction": 0.001861431300915428,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4742_20150918_185419_875\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150918_185622_484",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.974023342132568,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4742_20150918_185622_484\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150918_190040_826",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.994176387786865,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4742_20150918_190040_826\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150918_190218_179",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.989192962646484,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4742_20150918_190218_179\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150919_084910_107",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.986811637878418,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4742_20150919_084910_107\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "47L8_20150430_163434_188",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 6,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9995981402944331,
+      "mean_effective_frames": 5.992986679077148,
+      "no_support_fraction": 0.0004018597055669299,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\47L8_20150430_163434_188\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "47L8_20150518_144020_604",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.999968009651945,
+      "mean_effective_frames": 9.953531265258789,
+      "no_support_fraction": 3.199034805498684e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\47L8_20150518_144020_604\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "47L8_20150630_191231_508",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.750943183898926,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\47L8_20150630_191231_508\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "47L8_20150630_200940_224",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.99981628400117,
+      "mean_effective_frames": 9.990033149719238,
+      "no_support_fraction": 0.00018371599883006728,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\47L8_20150630_200940_224\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "47L8_20150701_154636_066",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999643536121673,
+      "mean_effective_frames": 9.873392105102539,
+      "no_support_fraction": 3.564638783269962e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\47L8_20150701_154636_066\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4KK2_20150823_152106_985",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9974154845471386,
+      "mean_effective_frames": 9.99561882019043,
+      "no_support_fraction": 0.0025845154528614605,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4KK2_20150823_152106_985\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4KK2_20150829_162922_083",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9856308496636443,
+      "mean_effective_frames": 9.982550621032715,
+      "no_support_fraction": 0.01436915033635566,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4KK2_20150829_162922_083\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4KK2_20150906_172222_214",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9998491883591694,
+      "mean_effective_frames": 9.992366790771484,
+      "no_support_fraction": 0.00015081164083065223,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4KK2_20150906_172222_214\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4KK2_20150910_131804_951",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999996953300185,
+      "mean_effective_frames": 9.99010944366455,
+      "no_support_fraction": 3.0466998147606515e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4KK2_20150910_131804_951\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4KK2_20150910_145708_024",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.989004135131836,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4KK2_20150910_145708_024\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4WBR_20150516_112748_501",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9925809812810763,
+      "mean_effective_frames": 9.95837116241455,
+      "no_support_fraction": 0.007419018718923662,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4WBR_20150516_112748_501\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4WBR_20150516_120057_166",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.99966151165058,
+      "mean_effective_frames": 9.84802532196045,
+      "no_support_fraction": 0.00033848834941990833,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\4WBR_20150516_120057_166\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20151225_152852_273",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 4,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 3.9324307441711426,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5066_20151225_152852_273\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20151225_161522_927",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9951118564709834,
+      "mean_effective_frames": 7.977232456207275,
+      "no_support_fraction": 0.004888143529016545,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5066_20151225_161522_927\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160413_170521_051",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999996719366759,
+      "mean_effective_frames": 6.904502868652344,
+      "no_support_fraction": 3.280633240950701e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5066_20160413_170521_051\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160413_171343_904",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9942766072478374,
+      "mean_effective_frames": 6.732797622680664,
+      "no_support_fraction": 0.005723392752162593,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5066_20160413_171343_904\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160504_181920_148",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 7,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9993061460695389,
+      "mean_effective_frames": 6.989837646484375,
+      "no_support_fraction": 0.0006938539304610733,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5066_20160504_181920_148\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160504_184741_899",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 7,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9986270549886621,
+      "mean_effective_frames": 6.971433162689209,
+      "no_support_fraction": 0.0013729450113378686,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5066_20160504_184741_899\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160721_183005_439",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 5,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9980791892374233,
+      "mean_effective_frames": 4.186797142028809,
+      "no_support_fraction": 0.0019208107625766355,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5066_20160721_183005_439\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160722_183026_986",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 3,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9993199247291509,
+      "mean_effective_frames": 2.999166488647461,
+      "no_support_fraction": 0.0006800752708490804,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5066_20160722_183026_986\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141005_140124_873",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9967661149825784,
+      "mean_effective_frames": 9.916454315185547,
+      "no_support_fraction": 0.003233885017421603,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20141005_140124_873\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141006_102246_788",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 6,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9998728025023756,
+      "mean_effective_frames": 5.94766902923584,
+      "no_support_fraction": 0.0001271974976243269,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20141006_102246_788\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141007_135000_213",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.919856071472168,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20141007_135000_213\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141007_173502_483",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9995060579664238,
+      "mean_effective_frames": 9.341886520385742,
+      "no_support_fraction": 0.00049394203357618,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20141007_173502_483\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141007_173602_240",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9918123416217929,
+      "mean_effective_frames": 9.759186744689941,
+      "no_support_fraction": 0.008187658378207159,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20141007_173602_240\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141010_173648_475",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 6,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.999944072695597,
+      "mean_effective_frames": 5.990760326385498,
+      "no_support_fraction": 5.592730440291416e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20141010_173648_475\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141010_180937_237",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 6,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 5.993075847625732,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20141010_180937_237\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150328_160520_398",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9999965354767184,
+      "mean_effective_frames": 9.969962120056152,
+      "no_support_fraction": 3.4645232815964523e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20150328_160520_398\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150328_171926_643",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9927363794741844,
+      "mean_effective_frames": 9.787099838256836,
+      "no_support_fraction": 0.007263620525815648,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20150328_171926_643\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150328_173812_141",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.990431481628128,
+      "mean_effective_frames": 9.754712104797363,
+      "no_support_fraction": 0.009568518371872031,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20150328_173812_141\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150403_093136_401",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.999447656002534,
+      "mean_effective_frames": 9.585647583007812,
+      "no_support_fraction": 0.0005523439974659487,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20150403_093136_401\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150403_162152_482",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.972472190856934,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20150403_162152_482\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150403_181327_943",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9906576655052265,
+      "mean_effective_frames": 9.709525108337402,
+      "no_support_fraction": 0.00934233449477352,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20150403_181327_943\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150404_132155_318",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9999717888818499,
+      "mean_effective_frames": 9.519194602966309,
+      "no_support_fraction": 2.821111815014254e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\5a9e_20150404_132155_318\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6FHF_20150303_115050_790",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9923131763673588,
+      "mean_effective_frames": 9.861638069152832,
+      "no_support_fraction": 0.007686823632641123,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6FHF_20150303_115050_790\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6FHF_20150307_154113_351",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9982292580676612,
+      "mean_effective_frames": 9.935739517211914,
+      "no_support_fraction": 0.0017707419323388905,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6FHF_20150307_154113_351\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6FHF_20150307_215759_906",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9995085673198791,
+      "mean_effective_frames": 9.929036140441895,
+      "no_support_fraction": 0.0004914326801208931,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6FHF_20150307_215759_906\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6FHF_20150308_130849_627",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.999859851808521,
+      "mean_effective_frames": 9.988295555114746,
+      "no_support_fraction": 0.00014014819147898996,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6FHF_20150308_130849_627\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150307_163718_374",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999908599005557,
+      "mean_effective_frames": 9.076016426086426,
+      "no_support_fraction": 9.140099444281954e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150307_163718_374\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150307_164205_458",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999972579701667,
+      "mean_effective_frames": 8.95166015625,
+      "no_support_fraction": 2.742029833284586e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150307_164205_458\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150314_153413_862",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.123807907104492,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150314_153413_862\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150321_133419_065",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9961440967144389,
+      "mean_effective_frames": 9.949788093566895,
+      "no_support_fraction": 0.0038559032855610804,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150321_133419_065\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150321_145055_658",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9953604855220824,
+      "mean_effective_frames": 9.823017120361328,
+      "no_support_fraction": 0.00463951447791752,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150321_145055_658\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150321_151858_636",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9986338598030613,
+      "mean_effective_frames": 8.54208755493164,
+      "no_support_fraction": 0.001366140196938676,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150321_151858_636\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150321_151956_104",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.742782592773438,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150321_151956_104\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150325_113420_008",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999521668129082,
+      "mean_effective_frames": 9.650370597839355,
+      "no_support_fraction": 4.7833187091742226e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150325_113420_008\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150328_160426_633",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999960392902408,
+      "mean_effective_frames": 9.887678146362305,
+      "no_support_fraction": 3.960709759188846e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150328_160426_633\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150328_170747_463",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.777549743652344,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150328_170747_463\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150403_152401_583",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999954299502779,
+      "mean_effective_frames": 9.85982894897461,
+      "no_support_fraction": 4.570049722140977e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150403_152401_583\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150403_174605_886",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9998400482597251,
+      "mean_effective_frames": 9.883209228515625,
+      "no_support_fraction": 0.00015995174027493418,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150403_174605_886\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150403_175442_492",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9990765452861461,
+      "mean_effective_frames": 9.934591293334961,
+      "no_support_fraction": 0.0009234547138539534,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150403_175442_492\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150404_121844_208",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9898593643365506,
+      "mean_effective_frames": 9.450376510620117,
+      "no_support_fraction": 0.010140635663449351,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150404_121844_208\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150404_130348_582",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9967549600272985,
+      "mean_effective_frames": 9.919488906860352,
+      "no_support_fraction": 0.00324503997270157,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150404_130348_582\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150404_132319_709",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9726598298722824,
+      "mean_effective_frames": 9.474839210510254,
+      "no_support_fraction": 0.027340170127717656,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150404_132319_709\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150404_132758_328",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.998477564102564,
+      "mean_effective_frames": 9.958856582641602,
+      "no_support_fraction": 0.0015224358974358974,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150404_132758_328\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150410_063210_560",
+      "policy": "official",
+      "status": "SKIPPED_EXISTS"
+    },
+    {
+      "scene_id": "6G7M_20150411_121953_732",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9956998878814468,
+      "mean_effective_frames": 9.988253593444824,
+      "no_support_fraction": 0.004300112118553183,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150411_121953_732\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150415_183910_626",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.947399139404297,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150415_183910_626\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150415_185322_439",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9920724870819928,
+      "mean_effective_frames": 9.947688102722168,
+      "no_support_fraction": 0.007927512918007215,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150415_185322_439\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150417_063859_191",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9964707029345813,
+      "mean_effective_frames": 9.655677795410156,
+      "no_support_fraction": 0.0035292970654187384,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150417_063859_191\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150421_121002_835",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.22142219543457,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\6G7M_20150421_121002_835\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "J6ZC_20150408_180542_401",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999942112703519,
+      "mean_effective_frames": 9.813299179077148,
+      "no_support_fraction": 5.788729648045238e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\J6ZC_20150408_180542_401\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "J6ZC_20150408_183124_341",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9991664229306815,
+      "mean_effective_frames": 9.950580596923828,
+      "no_support_fraction": 0.0008335770693185142,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\J6ZC_20150408_183124_341\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "J6ZC_20150408_183238_027",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.999936628643853,
+      "mean_effective_frames": 9.093751907348633,
+      "no_support_fraction": 6.337135614702154e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\J6ZC_20150408_183238_027\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "JN34_20150319_183334_317",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 6,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999911645705372,
+      "mean_effective_frames": 5.986595630645752,
+      "no_support_fraction": 8.835429462805888e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\JN34_20150319_183334_317\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "JN34_20150328_181324_374",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9997782002534854,
+      "mean_effective_frames": 9.96743106842041,
+      "no_support_fraction": 0.00022179974651457543,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\JN34_20150328_181324_374\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20141007_235657_307",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9956584573962622,
+      "mean_effective_frames": 9.989075660705566,
+      "no_support_fraction": 0.004341542603737726,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20141007_235657_307\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150109_171200_810",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9997916336712068,
+      "mean_effective_frames": 9.980330467224121,
+      "no_support_fraction": 0.00020836632879315807,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150109_171200_810\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150222_151204_652",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9995308045612924,
+      "mean_effective_frames": 9.96023941040039,
+      "no_support_fraction": 0.00046919543870763386,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150222_151204_652\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150226_144326_422",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9999861419068736,
+      "mean_effective_frames": 9.920862197875977,
+      "no_support_fraction": 1.385809312638581e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150226_144326_422\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150408_154240_395",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.91843318939209,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150408_154240_395\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150408_183259_217",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9999990101362053,
+      "mean_effective_frames": 9.945942878723145,
+      "no_support_fraction": 9.898637947418435e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150408_183259_217\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_191810_374",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9999990101362053,
+      "mean_effective_frames": 9.975944519042969,
+      "no_support_fraction": 9.898637947418435e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150424_191810_374\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_192545_763",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9963741289198607,
+      "mean_effective_frames": 9.965903282165527,
+      "no_support_fraction": 0.0036258710801393727,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150424_192545_763\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_192800_654",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9984572972758948,
+      "mean_effective_frames": 9.618441581726074,
+      "no_support_fraction": 0.0015427027241051632,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150424_192800_654\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_201100_596",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9945250633512829,
+      "mean_effective_frames": 9.839974403381348,
+      "no_support_fraction": 0.005474936648717136,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150424_201100_596\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_203526_981",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.979286193847656,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150424_203526_981\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_203727_155",
+      "policy": "official",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9990987290148875,
+      "mean_effective_frames": 9.825349807739258,
+      "no_support_fraction": 0.0009012709851124486,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\official\\c1b1_20150424_203727_155\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0006_20160722_115157_431",
+      "policy": "metadata",
+      "status": "SKIPPED_EXISTS"
+    },
+    {
+      "scene_id": "0006_20160727_185921_651",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 4,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9999996745249365,
+      "mean_effective_frames": 3.98933482170105,
+      "no_support_fraction": 3.2547506340254236e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0006_20160727_185921_651\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0006_20160727_200154_366",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9967621740692715,
+      "mean_effective_frames": 6.9560370445251465,
+      "no_support_fraction": 0.0032378259307284914,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0006_20160727_200154_366\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0009_20160702_154921_383",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9993510027235754,
+      "mean_effective_frames": 6.994054794311523,
+      "no_support_fraction": 0.0006489972764246694,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0009_20160702_154921_383\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0030_20151121_161242_822",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 5,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 4.961846351623535,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0030_20151121_161242_822\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0030_20151214_101221_477",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999996719366759,
+      "mean_effective_frames": 7.945601940155029,
+      "no_support_fraction": 3.280633240950701e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0030_20151214_101221_477\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0039_20141005_130438_317",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999972579701667,
+      "mean_effective_frames": 9.885090827941895,
+      "no_support_fraction": 2.742029833284586e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0039_20141005_130438_317\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0039_20141006_110442_472",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 6,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999975626401482,
+      "mean_effective_frames": 5.6380205154418945,
+      "no_support_fraction": 2.4373598518085212e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0039_20141006_110442_472\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0039_20141007_135645_851",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9567725090182314,
+      "mean_effective_frames": 9.82809829711914,
+      "no_support_fraction": 0.04322749098176855,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0039_20141007_135645_851\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0039_20141009_180342_102",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.928936004638672,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0039_20141009_180342_102\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0043_20160825_193900_964",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 3,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 2.994692087173462,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0043_20160825_193900_964\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0043_20160917_113940_016",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9999990235748097,
+      "mean_effective_frames": 6.98657751083374,
+      "no_support_fraction": 9.76425190207627e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0043_20160917_113940_016\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0043_20161103_114437_266",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 3,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 2.9990429878234863,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0043_20161103_114437_266\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0047_20160609_110125_873",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9990723960693028,
+      "mean_effective_frames": 6.989713191986084,
+      "no_support_fraction": 0.0009276039306972457,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0047_20160609_110125_873\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0047_20160609_133132_746",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9950231608055117,
+      "mean_effective_frames": 6.980893611907959,
+      "no_support_fraction": 0.004976839194488275,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0047_20160609_133132_746\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0127_20161018_111029_303",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9994170741614461,
+      "mean_effective_frames": 6.989482879638672,
+      "no_support_fraction": 0.0005829258385539534,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0127_20161018_111029_303\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0132_20160917_175200_202",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 3,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9999944669239221,
+      "mean_effective_frames": 2.9923765659332275,
+      "no_support_fraction": 5.5330760778432196e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0132_20160917_175200_202\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0155_20160816_115629_383",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 0.9999990235748097,
+      "mean_effective_frames": 6.759110927581787,
+      "no_support_fraction": 9.76425190207627e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0155_20160816_115629_383\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0155_20160923_180141_698",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 3,
+      "shape": [
+        1518,
+        2024,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 2.9952337741851807,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0155_20160923_180141_698\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0218_20141031_195419_627",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999600882324267,
+      "mean_effective_frames": 9.95733642578125,
+      "no_support_fraction": 3.991176757336453e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0218_20141031_195419_627\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0218_20141102_112123_601",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.999898240226187,
+      "mean_effective_frames": 9.642247200012207,
+      "no_support_fraction": 0.00010175977381300575,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0218_20141102_112123_601\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0218_20150328_182248_937",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999981719801111,
+      "mean_effective_frames": 9.321456909179688,
+      "no_support_fraction": 1.8280198888563908e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0218_20150328_182248_937\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0272_20160515_130708_549",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 3,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999996719366759,
+      "mean_effective_frames": 2.9914090633392334,
+      "no_support_fraction": 3.280633240950701e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0272_20160515_130708_549\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0272_20160521_145117_858",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 2,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 1.9985358715057373,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0272_20160521_145117_858\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0382_20150912_125455_388",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999845810237675,
+      "mean_effective_frames": 7.969618797302246,
+      "no_support_fraction": 1.5418976232468294e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0382_20150912_125455_388\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0382_20150912_130914_161",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999904861636012,
+      "mean_effective_frames": 7.991313934326172,
+      "no_support_fraction": 9.513836398757034e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0382_20150912_130914_161\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0382_20150912_131056_666",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9998766481901402,
+      "mean_effective_frames": 7.985596179962158,
+      "no_support_fraction": 0.00012335180985974635,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0382_20150912_131056_666\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0382_20150913_115214_654",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9995748299319728,
+      "mean_effective_frames": 7.935993671417236,
+      "no_support_fraction": 0.00042517006802721087,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0382_20150913_115214_654\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0382_20150924_093447_259",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9990997942386831,
+      "mean_effective_frames": 7.988780498504639,
+      "no_support_fraction": 0.0009002057613168725,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0382_20150924_093447_259\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_131451_875",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9982875094482238,
+      "mean_effective_frames": 7.989388465881348,
+      "no_support_fraction": 0.001712490551776266,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0543_20150918_131451_875\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_143723_450",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9931237927269674,
+      "mean_effective_frames": 7.966004371643066,
+      "no_support_fraction": 0.00687620727303267,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0543_20150918_143723_450\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_175650_498",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 8,
+      "shape": [
+        1224,
+        1632,
+        4
+      ],
+      "support_fraction": 0.9999994993912598,
+      "mean_effective_frames": 7.97580623626709,
+      "no_support_fraction": 5.006087402281174e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0543_20150918_175650_498\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_185854_904",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.999882553329974,
+      "mean_effective_frames": 7.959810733795166,
+      "no_support_fraction": 0.0001174466700260351,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0543_20150918_185854_904\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_191324_709",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.987779140472412,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0543_20150918_191324_709\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0543_20150918_192012_043",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.990446090698242,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0543_20150918_192012_043\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150905_181412_593",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999934387335181,
+      "mean_effective_frames": 9.977294921875,
+      "no_support_fraction": 6.561266481901402e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0919_20150905_181412_593\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150906_130312_427",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9994705057949106,
+      "mean_effective_frames": 9.98110580444336,
+      "no_support_fraction": 0.0005294942050894432,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0919_20150906_130312_427\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150906_172244_696",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.999944557298228,
+      "mean_effective_frames": 9.981276512145996,
+      "no_support_fraction": 5.544270177206685e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0919_20150906_172244_696\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150906_192348_560",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9987090708196859,
+      "mean_effective_frames": 9.985746383666992,
+      "no_support_fraction": 0.001290929180314101,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0919_20150906_192348_560\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150906_193146_584",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.933876991271973,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0919_20150906_193146_584\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150910_131720_137",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999970474300831,
+      "mean_effective_frames": 7.988559722900391,
+      "no_support_fraction": 2.9525699168556312e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0919_20150910_131720_137\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "0919_20150910_144305_624",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999356995884774,
+      "mean_effective_frames": 7.991150379180908,
+      "no_support_fraction": 6.430041152263375e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\0919_20150910_144305_624\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150606_190715_559",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.449347019195557,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150606_190715_559\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150606_224837_294",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9989211635955932,
+      "mean_effective_frames": 9.802120208740234,
+      "no_support_fraction": 0.0010788364044067467,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150606_224837_294\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150607_135208_428",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.999809276591596,
+      "mean_effective_frames": 9.969438552856445,
+      "no_support_fraction": 0.00019072340840401678,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150607_135208_428\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150612_193954_263",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999990859900556,
+      "mean_effective_frames": 9.935086250305176,
+      "no_support_fraction": 9.140099444281954e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150612_193954_263\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150612_201525_012",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9994247830749732,
+      "mean_effective_frames": 9.8483304977417,
+      "no_support_fraction": 0.0005752169250268109,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150612_201525_012\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150612_205903_877",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9997778955835039,
+      "mean_effective_frames": 9.978074073791504,
+      "no_support_fraction": 0.00022210441649605147,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150612_205903_877\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150613_161602_882",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9978365384615384,
+      "mean_effective_frames": 9.953100204467773,
+      "no_support_fraction": 0.0021634615384615386,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150613_161602_882\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150615_050210_628",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9986993638490786,
+      "mean_effective_frames": 9.818461418151855,
+      "no_support_fraction": 0.001300636150921322,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150615_050210_628\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150615_151529_869",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.98226547241211,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150615_151529_869\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150615_190619_266",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999984766500927,
+      "mean_effective_frames": 9.9913911819458,
+      "no_support_fraction": 1.5233499073803256e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150615_190619_266\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150625_053111_880",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999978673101296,
+      "mean_effective_frames": 9.86275577545166,
+      "no_support_fraction": 2.132689870332456e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150625_053111_880\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150626_104554_024",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9895138685775567,
+      "mean_effective_frames": 9.96151351928711,
+      "no_support_fraction": 0.01048613142244321,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150626_104554_024\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150626_164139_926",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999996953300185,
+      "mean_effective_frames": 9.971443176269531,
+      "no_support_fraction": 3.0466998147606515e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150626_164139_926\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150722_171315_319",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9995015599103052,
+      "mean_effective_frames": 9.090821266174316,
+      "no_support_fraction": 0.0004984400896948425,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150722_171315_319\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150723_184246_613",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9935851735400214,
+      "mean_effective_frames": 9.736673355102539,
+      "no_support_fraction": 0.006414826459978551,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150723_184246_613\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150729_181237_134",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9995627985765818,
+      "mean_effective_frames": 9.859254837036133,
+      "no_support_fraction": 0.0004372014234181535,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150729_181237_134\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150731_214303_007",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9954665106756362,
+      "mean_effective_frames": 9.97181224822998,
+      "no_support_fraction": 0.004533489324363849,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150731_214303_007\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150810_140637_256",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999847665009262,
+      "mean_effective_frames": 9.613475799560547,
+      "no_support_fraction": 1.5233499073803256e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150810_140637_256\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150810_194922_367",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9991999366286438,
+      "mean_effective_frames": 9.875646591186523,
+      "no_support_fraction": 0.0008000633713561471,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150810_194922_367\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150817_213745_517",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9969983913424978,
+      "mean_effective_frames": 9.975797653198242,
+      "no_support_fraction": 0.0030016086575021935,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150817_213745_517\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150819_114528_402",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999996953300185,
+      "mean_effective_frames": 9.91167163848877,
+      "no_support_fraction": 3.0466998147606515e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150819_114528_402\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150820_174443_599",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9968064492541678,
+      "mean_effective_frames": 9.661747932434082,
+      "no_support_fraction": 0.0031935507458321147,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150820_174443_599\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150820_190702_015",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9998357828799844,
+      "mean_effective_frames": 9.065807342529297,
+      "no_support_fraction": 0.0001642171200155991,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150820_190702_015\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "33TJ_20150822_185205_562",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9938983742809788,
+      "mean_effective_frames": 9.99337100982666,
+      "no_support_fraction": 0.006101625719021156,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\33TJ_20150822_185205_562\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150918_130425_235",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9999934387335181,
+      "mean_effective_frames": 7.819291114807129,
+      "no_support_fraction": 6.561266481901402e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4742_20150918_130425_235\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150918_185419_875",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9981385686990846,
+      "mean_effective_frames": 7.991106033325195,
+      "no_support_fraction": 0.001861431300915428,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4742_20150918_185419_875\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150918_185622_484",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.974023342132568,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4742_20150918_185622_484\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150918_190040_826",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.994056701660156,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4742_20150918_190040_826\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150918_190218_179",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.945385456085205,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4742_20150918_190218_179\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4742_20150919_084910_107",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.986811637878418,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4742_20150919_084910_107\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "47L8_20150430_163434_188",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 6,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9996011869942478,
+      "mean_effective_frames": 5.990431308746338,
+      "no_support_fraction": 0.0003988130057521692,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\47L8_20150430_163434_188\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "47L8_20150518_144020_604",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.999968009651945,
+      "mean_effective_frames": 9.952803611755371,
+      "no_support_fraction": 3.199034805498684e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\47L8_20150518_144020_604\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "47L8_20150630_191231_508",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.750943183898926,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\47L8_20150630_191231_508\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "47L8_20150630_200940_224",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9998123232914108,
+      "mean_effective_frames": 9.987872123718262,
+      "no_support_fraction": 0.00018767670858925613,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\47L8_20150630_200940_224\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "47L8_20150701_154636_066",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999643536121673,
+      "mean_effective_frames": 9.873392105102539,
+      "no_support_fraction": 3.564638783269962e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\47L8_20150701_154636_066\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4KK2_20150823_152106_985",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9974112191673978,
+      "mean_effective_frames": 9.993629455566406,
+      "no_support_fraction": 0.0025887808326021254,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4KK2_20150823_152106_985\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4KK2_20150829_162922_083",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9856308496636443,
+      "mean_effective_frames": 9.982550621032715,
+      "no_support_fraction": 0.01436915033635566,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4KK2_20150829_162922_083\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4KK2_20150906_172222_214",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9998446183094472,
+      "mean_effective_frames": 9.98830509185791,
+      "no_support_fraction": 0.0001553816905527932,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4KK2_20150906_172222_214\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4KK2_20150910_131804_951",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999996953300185,
+      "mean_effective_frames": 9.99010944366455,
+      "no_support_fraction": 3.0466998147606515e-07,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4KK2_20150910_131804_951\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4KK2_20150910_145708_024",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.96949291229248,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4KK2_20150910_145708_024\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4WBR_20150516_112748_501",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9925809812810763,
+      "mean_effective_frames": 9.95837116241455,
+      "no_support_fraction": 0.007419018718923662,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4WBR_20150516_112748_501\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "4WBR_20150516_120057_166",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9996843618991907,
+      "mean_effective_frames": 9.857101440429688,
+      "no_support_fraction": 0.00031563810080920346,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\4WBR_20150516_120057_166\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20151225_152852_273",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 4,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 3.9371798038482666,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5066_20151225_152852_273\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20151225_161522_927",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 8,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9951197299907617,
+      "mean_effective_frames": 7.978106498718262,
+      "no_support_fraction": 0.004880270009238263,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5066_20151225_161522_927\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160413_170521_051",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 6.87942361831665,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5066_20160413_170521_051\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160413_171343_904",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 7,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9942766072478374,
+      "mean_effective_frames": 6.732797622680664,
+      "no_support_fraction": 0.005723392752162593,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5066_20160413_171343_904\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160504_181920_148",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 7,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9993061460695389,
+      "mean_effective_frames": 6.989837646484375,
+      "no_support_fraction": 0.0006938539304610733,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5066_20160504_181920_148\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160504_184741_899",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 7,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9986270549886621,
+      "mean_effective_frames": 6.971433162689209,
+      "no_support_fraction": 0.0013729450113378686,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5066_20160504_184741_899\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160721_183005_439",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 5,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9984764739229025,
+      "mean_effective_frames": 4.161507606506348,
+      "no_support_fraction": 0.0015235260770975058,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5066_20160721_183005_439\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5066_20160722_183026_986",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 3,
+      "shape": [
+        1512,
+        2016,
+        4
+      ],
+      "support_fraction": 0.9993245176156883,
+      "mean_effective_frames": 2.9987354278564453,
+      "no_support_fraction": 0.0006754823843117493,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5066_20160722_183026_986\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141005_140124_873",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9967765085524232,
+      "mean_effective_frames": 9.913681030273438,
+      "no_support_fraction": 0.0032234914475768135,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20141005_140124_873\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141006_102246_788",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 6,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9998728025023756,
+      "mean_effective_frames": 5.94766902923584,
+      "no_support_fraction": 0.0001271974976243269,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20141006_102246_788\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141007_135000_213",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.881250381469727,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20141007_135000_213\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141007_173502_483",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9994174651567944,
+      "mean_effective_frames": 9.305121421813965,
+      "no_support_fraction": 0.0005825348432055749,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20141007_173502_483\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141007_173602_240",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9918123416217929,
+      "mean_effective_frames": 9.759186744689941,
+      "no_support_fraction": 0.008187658378207159,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20141007_173602_240\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141010_173648_475",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 6,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9999465473550839,
+      "mean_effective_frames": 5.980583190917969,
+      "no_support_fraction": 5.345264491605955e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20141010_173648_475\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20141010_180937_237",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 6,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 5.993075847625732,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20141010_180937_237\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150328_160520_398",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9999965354767184,
+      "mean_effective_frames": 9.969962120056152,
+      "no_support_fraction": 3.4645232815964523e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20150328_160520_398\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150328_171926_643",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9927363794741844,
+      "mean_effective_frames": 9.787099838256836,
+      "no_support_fraction": 0.007263620525815648,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20150328_171926_643\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150328_173812_141",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9905641233766234,
+      "mean_effective_frames": 9.72519302368164,
+      "no_support_fraction": 0.009435876623376624,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20150328_173812_141\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150403_093136_401",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9994432016154577,
+      "mean_effective_frames": 9.558439254760742,
+      "no_support_fraction": 0.000556798384542287,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20150403_093136_401\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150403_162152_482",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.96506404876709,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20150403_162152_482\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150403_181327_943",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9906576655052265,
+      "mean_effective_frames": 9.709525108337402,
+      "no_support_fraction": 0.00934233449477352,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20150403_181327_943\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "5a9e_20150404_132155_318",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9999821824516947,
+      "mean_effective_frames": 9.492443084716797,
+      "no_support_fraction": 1.7817548305353183e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\5a9e_20150404_132155_318\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6FHF_20150303_115050_790",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9923131763673588,
+      "mean_effective_frames": 9.861638069152832,
+      "no_support_fraction": 0.007686823632641123,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6FHF_20150303_115050_790\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6FHF_20150307_154113_351",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9982999415033635,
+      "mean_effective_frames": 9.935760498046875,
+      "no_support_fraction": 0.0017000584966364435,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6FHF_20150307_154113_351\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6FHF_20150307_215759_906",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9995085673198791,
+      "mean_effective_frames": 9.929036140441895,
+      "no_support_fraction": 0.0004914326801208931,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6FHF_20150307_215759_906\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6FHF_20150308_130849_627",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9998592424685581,
+      "mean_effective_frames": 9.985650062561035,
+      "no_support_fraction": 0.00014075753144194208,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6FHF_20150308_130849_627\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150307_163718_374",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999908599005557,
+      "mean_effective_frames": 9.076016426086426,
+      "no_support_fraction": 9.140099444281954e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150307_163718_374\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150307_164205_458",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999975626401482,
+      "mean_effective_frames": 8.334810256958008,
+      "no_support_fraction": 2.4373598518085212e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150307_164205_458\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150314_153413_862",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 7.624971389770508,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150314_153413_862\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150321_133419_065",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9961736497026421,
+      "mean_effective_frames": 9.944265365600586,
+      "no_support_fraction": 0.003826350297357902,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150321_133419_065\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150321_145055_658",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9953525641025641,
+      "mean_effective_frames": 9.841673851013184,
+      "no_support_fraction": 0.004647435897435897,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150321_145055_658\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150321_151858_636",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9986250243735986,
+      "mean_effective_frames": 8.833416938781738,
+      "no_support_fraction": 0.001374975626401482,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150321_151858_636\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150321_151956_104",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.742782592773438,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150321_151956_104\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150325_113420_008",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999588695525007,
+      "mean_effective_frames": 9.721905708312988,
+      "no_support_fraction": 4.113044749926879e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150325_113420_008\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150328_160426_633",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999966486302038,
+      "mean_effective_frames": 9.87803840637207,
+      "no_support_fraction": 3.3513697962367164e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150328_160426_633\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150328_170747_463",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.777549743652344,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150328_170747_463\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150403_152401_583",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999969533001852,
+      "mean_effective_frames": 9.875513076782227,
+      "no_support_fraction": 3.046699814760651e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150403_152401_583\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150403_174605_886",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9657691089012381,
+      "mean_effective_frames": 9.89519214630127,
+      "no_support_fraction": 0.034230891098761825,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150403_174605_886\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150403_175442_492",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9990765452861461,
+      "mean_effective_frames": 9.934591293334961,
+      "no_support_fraction": 0.0009234547138539534,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150403_175442_492\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150404_121844_208",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9895175246173346,
+      "mean_effective_frames": 9.390398979187012,
+      "no_support_fraction": 0.010482475382665496,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150404_121844_208\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150404_130348_582",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9967549600272985,
+      "mean_effective_frames": 9.919488906860352,
+      "no_support_fraction": 0.00324503997270157,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150404_130348_582\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150404_132319_709",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9235674417470996,
+      "mean_effective_frames": 7.665790557861328,
+      "no_support_fraction": 0.07643255825290046,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150404_132319_709\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150404_132758_328",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9984824388222677,
+      "mean_effective_frames": 9.952646255493164,
+      "no_support_fraction": 0.0015175611777322805,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150404_132758_328\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150410_063210_560",
+      "policy": "metadata",
+      "status": "SKIPPED_EXISTS"
+    },
+    {
+      "scene_id": "6G7M_20150411_121953_732",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9957318782295018,
+      "mean_effective_frames": 9.986432075500488,
+      "no_support_fraction": 0.004268121770498196,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150411_121953_732\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150415_183910_626",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.915186882019043,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150415_183910_626\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150415_185322_439",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9779644389197621,
+      "mean_effective_frames": 9.944997787475586,
+      "no_support_fraction": 0.022035561080237888,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150415_185322_439\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150417_063859_191",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9964707029345813,
+      "mean_effective_frames": 9.655677795410156,
+      "no_support_fraction": 0.0035292970654187384,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150417_063859_191\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "6G7M_20150421_121002_835",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.22142219543457,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\6G7M_20150421_121002_835\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "J6ZC_20150408_180542_401",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.999993601930389,
+      "mean_effective_frames": 9.792695999145508,
+      "no_support_fraction": 6.398069610997368e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\J6ZC_20150408_180542_401\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "J6ZC_20150408_183124_341",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.985770083845179,
+      "mean_effective_frames": 9.944432258605957,
+      "no_support_fraction": 0.014229916154821097,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\J6ZC_20150408_183124_341\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "J6ZC_20150408_183238_027",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9864263429852783,
+      "mean_effective_frames": 9.154343605041504,
+      "no_support_fraction": 0.013573657014721654,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\J6ZC_20150408_183238_027\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "JN34_20150319_183334_317",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 6,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9999911645705372,
+      "mean_effective_frames": 5.986595630645752,
+      "no_support_fraction": 8.835429462805888e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\JN34_20150319_183334_317\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "JN34_20150328_181324_374",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1560,
+        2104,
+        4
+      ],
+      "support_fraction": 0.9974206639368236,
+      "mean_effective_frames": 9.971075057983398,
+      "no_support_fraction": 0.0025793360631763676,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\JN34_20150328_181324_374\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20141007_235657_307",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9956584573962622,
+      "mean_effective_frames": 9.989075660705566,
+      "no_support_fraction": 0.004341542603737726,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20141007_235657_307\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150109_171200_810",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9997916336712068,
+      "mean_effective_frames": 9.980330467224121,
+      "no_support_fraction": 0.00020836632879315807,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150109_171200_810\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150222_151204_652",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9995327842888818,
+      "mean_effective_frames": 9.967018127441406,
+      "no_support_fraction": 0.00046721571111815014,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150222_151204_652\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150226_144326_422",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9999861419068736,
+      "mean_effective_frames": 9.920862197875977,
+      "no_support_fraction": 1.385809312638581e-05,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150226_144326_422\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150408_154240_395",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.919516563415527,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150408_154240_395\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150408_183259_217",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.985824160595502,
+      "mean_effective_frames": 9.933612823486328,
+      "no_support_fraction": 0.014175839404497941,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150408_183259_217\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_191810_374",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9999985152043079,
+      "mean_effective_frames": 9.970203399658203,
+      "no_support_fraction": 1.4847956921127653e-06,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150424_191810_374\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_192545_763",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "validation",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9963741289198607,
+      "mean_effective_frames": 9.965903282165527,
+      "no_support_fraction": 0.0036258710801393727,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150424_192545_763\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_192800_654",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "test",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9984572972758948,
+      "mean_effective_frames": 9.618441581726074,
+      "no_support_fraction": 0.0015427027241051632,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150424_192800_654\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_201100_596",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9857325981944884,
+      "mean_effective_frames": 9.652972221374512,
+      "no_support_fraction": 0.014267401805511561,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150424_201100_596\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_203526_981",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 1.0,
+      "mean_effective_frames": 9.979286193847656,
+      "no_support_fraction": 0.0,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150424_203526_981\\fused_raw_v1.npz"
+    },
+    {
+      "scene_id": "c1b1_20150424_203727_155",
+      "policy": "metadata",
+      "status": "SUCCESS",
+      "split": "train",
+      "frames": 10,
+      "shape": [
+        1232,
+        1640,
+        4
+      ],
+      "support_fraction": 0.9815756651884701,
+      "mean_effective_frames": 9.813122749328613,
+      "no_support_fraction": 0.018424334811529934,
+      "output": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\fusion_confidence_weighted_v1\\metadata\\c1b1_20150424_203727_155\\fused_raw_v1.npz"
+    }
+  ]
+}

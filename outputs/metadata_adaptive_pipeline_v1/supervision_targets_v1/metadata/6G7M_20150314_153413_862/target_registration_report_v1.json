@@ -1,0 +1,176 @@
+{
+  "pipeline": "metadata_adaptive_pipeline_v1",
+  "stage": "supervision_target_preparation",
+  "version": "1.0.0",
+  "scene_id": "6G7M_20150314_153413_862",
+  "split": "validation",
+  "paired_spatial_loss_ready": true,
+  "development_exposed": false,
+  "target_source": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset\\results_20171023\\6G7M_20150314_153413_862\\merged.dng",
+  "metadata_alignment_npz": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\alignment_metadata_v1\\6G7M_20150314_153413_862\\aligned_burst_v1.npz",
+  "metadata_reference": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset\\bursts\\6G7M_20150314_153413_862\\payload_N000.dng",
+  "official_reference": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset\\bursts\\6G7M_20150314_153413_862\\payload_N003.dng",
+  "metadata_reference_index": 0,
+  "official_reference_index": 3,
+  "registration_method": "dense_farneback_forward_backward",
+  "raw_shape": [
+    1560,
+    2104,
+    4
+  ],
+  "channel_order": [
+    "R",
+    "G_on_R_row",
+    "G_on_B_row",
+    "B"
+  ],
+  "valid_fraction": 0.9968899288290923,
+  "mask_statistics": {
+    "flow_valid_fraction": 0.9968899288290923,
+    "target_valid_fraction_after_warp": 1.0,
+    "metadata_reference_valid_fraction": 1.0,
+    "official_reference_valid_fraction_diagnostic_only": 1.0
+  },
+  "flow_statistics": {
+    "flow_scale": 0.5,
+    "fb_consistent_fraction": 0.9968899288290923,
+    "fb_error_median": 2.168404344971009e-19,
+    "flow_resolution": [
+      780,
+      1052
+    ],
+    "method": "dense_farneback_forward_backward"
+  },
+  "metadata_decoder_info": {
+    "raw_shape": [
+      3120,
+      4208
+    ],
+    "packed_shape": [
+      1560,
+      2104,
+      4
+    ],
+    "cfa_tile_labels_row_major": [
+      "B",
+      "G",
+      "G",
+      "R"
+    ],
+    "canonical_positions": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "black_level_per_channel": [
+      64.0,
+      64.0,
+      64.0,
+      64.0
+    ],
+    "white_level": 1023.0,
+    "invalid_raw_pixel_count": 0
+  },
+  "official_decoder_info": {
+    "raw_shape": [
+      3120,
+      4208
+    ],
+    "packed_shape": [
+      1560,
+      2104,
+      4
+    ],
+    "cfa_tile_labels_row_major": [
+      "B",
+      "G",
+      "G",
+      "R"
+    ],
+    "canonical_positions": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "black_level_per_channel": [
+      64.0,
+      64.0,
+      64.0,
+      64.0
+    ],
+    "white_level": 1023.0,
+    "invalid_raw_pixel_count": 0
+  },
+  "target_decoder_info": {
+    "raw_shape": [
+      3120,
+      4208
+    ],
+    "packed_shape": [
+      1560,
+      2104,
+      4
+    ],
+    "cfa_tile_labels_row_major": [
+      "B",
+      "G",
+      "G",
+      "R"
+    ],
+    "canonical_positions": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "black_level_per_channel": [
+      1024.0,
+      1024.0,
+      1024.0,
+      1024.0
+    ],
+    "white_level": 16368.0,
+    "invalid_raw_pixel_count": 0
+  },
+  "supervision_assumption": "HDR+ merged.dng is assumed to be in official reference-frame coordinates; for differing references it is mapped into metadata-reference coordinates.",
+  "qa_status": "PREPARED_REQUIRES_VISUAL_AND_RADIOMETRIC_QA",
+  "warning": "Mask coverage and forward-backward consistency do not establish radiometric compatibility or perfect target correspondence. Validate before training."
+}

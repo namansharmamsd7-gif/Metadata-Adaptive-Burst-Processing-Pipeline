@@ -1,0 +1,100 @@
+{
+  "manifest": "scene_split_manifest_v1.csv",
+  "dataset_root": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset",
+  "primary_results_release": "results_20171023",
+  "seed": 20261123,
+  "split_targets": {
+    "train": 107,
+    "validation": 23,
+    "test": 23
+  },
+  "actual_split_counts": {
+    "train": 107,
+    "validation": 23,
+    "test": 23
+  },
+  "total_scenes": 153,
+  "cfa_counts_by_split": {
+    "train": {
+      "[[2, 3], [1, 0]]": 63,
+      "[[0, 1], [3, 2]]": 44
+    },
+    "validation": {
+      "[[2, 3], [1, 0]]": 12,
+      "[[0, 1], [3, 2]]": 11
+    },
+    "test": {
+      "[[2, 3], [1, 0]]": 14,
+      "[[0, 1], [3, 2]]": 9
+    }
+  },
+  "burst_bucket_counts_by_split": {
+    "train": {
+      "medium": 27,
+      "short": 7,
+      "long": 73
+    },
+    "validation": {
+      "short": 2,
+      "long": 14,
+      "medium": 7
+    },
+    "test": {
+      "medium": 5,
+      "short": 2,
+      "long": 16
+    }
+  },
+  "stratum_counts_by_split": {
+    "train": {
+      "[[2, 3], [1, 0]]|medium": 8,
+      "[[0, 1], [3, 2]]|short": 4,
+      "[[0, 1], [3, 2]]|medium": 19,
+      "[[2, 3], [1, 0]]|long": 52,
+      "[[2, 3], [1, 0]]|short": 3,
+      "[[0, 1], [3, 2]]|long": 21
+    },
+    "validation": {
+      "[[2, 3], [1, 0]]|short": 1,
+      "[[2, 3], [1, 0]]|long": 9,
+      "[[2, 3], [1, 0]]|medium": 2,
+      "[[0, 1], [3, 2]]|short": 1,
+      "[[0, 1], [3, 2]]|medium": 5,
+      "[[0, 1], [3, 2]]|long": 5
+    },
+    "test": {
+      "[[2, 3], [1, 0]]|medium": 1,
+      "[[2, 3], [1, 0]]|short": 1,
+      "[[0, 1], [3, 2]]|medium": 4,
+      "[[2, 3], [1, 0]]|long": 12,
+      "[[0, 1], [3, 2]]|short": 1,
+      "[[0, 1], [3, 2]]|long": 4
+    }
+  },
+  "development_exposed_scenes_forced_to_train": [
+    "0006_20160722_115157_431",
+    "0030_20151121_161242_822",
+    "0127_20161107_171749_524",
+    "33TJ_20150607_135208_428",
+    "6G7M_20150321_151956_104",
+    "9bf4_20150824_210544_967",
+    "JN34_20150328_181324_374",
+    "c483_20150901_105412_265"
+  ],
+  "crop_mismatch_scenes": [
+    "0127_20161107_171749_524",
+    "9bf4_20150824_210544_967",
+    "c483_20150901_105412_265"
+  ],
+  "crop_mismatch_scenes_held_in_train_pending_geometry_review": true,
+  "all_required_source_files_present": true,
+  "missing_source_scenes": [],
+  "validation_test_contain_no_development_exposed_scenes": true,
+  "notes": [
+    "Split is at scene level; all frames belonging to a scene stay in one partition.",
+    "CFA pattern and burst-length bucket are used for stratification.",
+    "Eight scenes used in focused pipeline diagnostics are forced into train to keep validation/test less exposed.",
+    "Three crop-mismatch scenes remain in train but are flagged as not ready for paired spatial losses until crop geometry is resolved.",
+    "This is a split manifest, not a declaration that all losses or training targets are already approved."
+  ]
+}

@@ -1,0 +1,39 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated images and datasets
+*.dng
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+*.npy
+*.npz
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+
+# Logs and local tracking
+*.log
+mlruns/
+mlflow.db

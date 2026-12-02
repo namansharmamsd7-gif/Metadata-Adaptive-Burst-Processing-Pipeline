@@ -1,0 +1,4574 @@
+{
+  "dataset_root": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset",
+  "scene_count": 153,
+  "scenes": {
+    "0006_20160722_115157_431": {
+      "scene_id": "0006_20160722_115157_431",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.6640625,
+        -0.6796875,
+        0.0078125,
+        -0.1484375,
+        1.3046875,
+        -0.1484375,
+        0.109375,
+        -0.7421875,
+        1.640625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "0006_20160727_185921_651": {
+      "scene_id": "0006_20160727_185921_651",
+      "burst_frame_count": 4,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rgb2rgb_matrix": [
+        1.6328125,
+        -0.6171875,
+        -0.015625,
+        -0.171875,
+        1.3828125,
+        -0.2109375,
+        0.125,
+        -0.8046875,
+        1.6796875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 4
+    },
+    "0006_20160727_200154_366": {
+      "scene_id": "0006_20160727_200154_366",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.6484375,
+        -0.8125,
+        0.1640625,
+        -0.2109375,
+        1.2265625,
+        -0.0078125,
+        0.1171875,
+        -0.7265625,
+        1.609375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "0009_20160702_154921_383": {
+      "scene_id": "0009_20160702_154921_383",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.65625,
+        -0.71875,
+        0.0625,
+        -0.15625,
+        1.2890625,
+        -0.1328125,
+        0.109375,
+        -0.7265625,
+        1.6171875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "0030_20151121_161242_822": {
+      "scene_id": "0030_20151121_161242_822",
+      "burst_frame_count": 5,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 5
+    },
+    "0030_20151214_101221_477": {
+      "scene_id": "0030_20151214_101221_477",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.7265625,
+        -0.703125,
+        -0.0234375,
+        -0.28125,
+        1.4609375,
+        -0.1796875,
+        0.015625,
+        -0.7109375,
+        1.6953125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0039_20141005_130438_317": {
+      "scene_id": "0039_20141005_130438_317",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7578125,
+        -0.6171875,
+        -0.140625,
+        -0.265625,
+        1.6796875,
+        -0.4140625,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0039_20141006_110442_472": {
+      "scene_id": "0039_20141006_110442_472",
+      "burst_frame_count": 6,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rgb2rgb_matrix": [
+        1.859375,
+        -0.703125,
+        -0.15625,
+        -0.234375,
+        1.6640625,
+        -0.4296875,
+        0.0078125,
+        -0.65625,
+        1.640625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 6
+    },
+    "0039_20141007_135645_851": {
+      "scene_id": "0039_20141007_135645_851",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.8984375,
+        -0.734375,
+        -0.1640625,
+        -0.21875,
+        1.65625,
+        -0.4375,
+        0.015625,
+        -0.625,
+        1.609375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0039_20141009_180342_102": {
+      "scene_id": "0039_20141009_180342_102",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.90625,
+        -0.7890625,
+        -0.125,
+        -0.2265625,
+        1.6484375,
+        -0.4296875,
+        0.015625,
+        -0.578125,
+        1.5546875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0043_20160825_193900_964": {
+      "scene_id": "0043_20160825_193900_964",
+      "burst_frame_count": 3,
+      "frame_indices": [
+        0,
+        1,
+        2
+      ],
+      "rgb2rgb_matrix": [
+        1.609375,
+        -0.515625,
+        -0.09375,
+        -0.1484375,
+        1.4296875,
+        -0.28125,
+        0.1171875,
+        -0.609375,
+        1.5
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 3
+    },
+    "0043_20160917_113940_016": {
+      "scene_id": "0043_20160917_113940_016",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.6640625,
+        -0.6796875,
+        0.0078125,
+        -0.1484375,
+        1.3046875,
+        -0.1484375,
+        0.109375,
+        -0.7421875,
+        1.640625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "0043_20161103_114437_266": {
+      "scene_id": "0043_20161103_114437_266",
+      "burst_frame_count": 3,
+      "frame_indices": [
+        0,
+        1,
+        2
+      ],
+      "rgb2rgb_matrix": [
+        1.6171875,
+        -0.5625,
+        -0.0546875,
+        -0.1484375,
+        1.375,
+        -0.21875,
+        0.125,
+        -0.734375,
+        1.609375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 3
+    },
+    "0047_20160609_110125_873": {
+      "scene_id": "0047_20160609_110125_873",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.6796875,
+        -0.7109375,
+        0.03125,
+        -0.3046875,
+        1.609375,
+        -0.3046875,
+        0.0234375,
+        -0.7109375,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "0047_20160609_133132_746": {
+      "scene_id": "0047_20160609_133132_746",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.625,
+        -0.6796875,
+        0.0546875,
+        -0.28125,
+        1.4375,
+        -0.15625,
+        0.0703125,
+        -0.6875,
+        1.6171875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "0127_20161018_111029_303": {
+      "scene_id": "0127_20161018_111029_303",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.765625,
+        -0.7890625,
+        0.0234375,
+        -0.265625,
+        1.2421875,
+        0.0234375,
+        -0.0078125,
+        -0.8671875,
+        1.875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "0127_20161107_171749_524": {
+      "scene_id": "0127_20161107_171749_524",
+      "burst_frame_count": 9,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rgb2rgb_matrix": [
+        1.609375,
+        -0.515625,
+        -0.09375,
+        -0.1484375,
+        1.4296875,
+        -0.28125,
+        0.1171875,
+        -0.609375,
+        1.5
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 9
+    },
+    "0132_20160917_175200_202": {
+      "scene_id": "0132_20160917_175200_202",
+      "burst_frame_count": 3,
+      "frame_indices": [
+        0,
+        1,
+        2
+      ],
+      "rgb2rgb_matrix": [
+        1.609375,
+        -0.515625,
+        -0.09375,
+        -0.1484375,
+        1.4296875,
+        -0.28125,
+        0.1171875,
+        -0.609375,
+        1.5
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 3
+    },
+    "0155_20160816_115629_383": {
+      "scene_id": "0155_20160816_115629_383",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.6640625,
+        -0.6796875,
+        0.0078125,
+        -0.1484375,
+        1.3046875,
+        -0.1484375,
+        0.109375,
+        -0.7421875,
+        1.640625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "0155_20160923_180141_698": {
+      "scene_id": "0155_20160923_180141_698",
+      "burst_frame_count": 3,
+      "frame_indices": [
+        0,
+        1,
+        2
+      ],
+      "rgb2rgb_matrix": [
+        1.6640625,
+        -0.6796875,
+        0.0078125,
+        -0.1484375,
+        1.3046875,
+        -0.1484375,
+        0.109375,
+        -0.7421875,
+        1.640625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 3
+    },
+    "0218_20141031_195419_627": {
+      "scene_id": "0218_20141031_195419_627",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.53125,
+        -0.578125,
+        0.046875,
+        -0.2109375,
+        1.25,
+        -0.03125,
+        0.0,
+        -0.8515625,
+        1.84375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0218_20141102_112123_601": {
+      "scene_id": "0218_20141102_112123_601",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.4921875,
+        -0.546875,
+        0.046875,
+        -0.1953125,
+        1.21875,
+        -0.0234375,
+        0.015625,
+        -0.8046875,
+        1.796875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0218_20150328_182248_937": {
+      "scene_id": "0218_20150328_182248_937",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.5234375,
+        -0.6328125,
+        0.109375,
+        -0.2265625,
+        1.328125,
+        -0.1015625,
+        0.0078125,
+        -0.734375,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0272_20160515_130708_549": {
+      "scene_id": "0272_20160515_130708_549",
+      "burst_frame_count": 3,
+      "frame_indices": [
+        0,
+        1,
+        2
+      ],
+      "rgb2rgb_matrix": [
+        1.703125,
+        -0.5859375,
+        -0.125,
+        -0.3046875,
+        1.796875,
+        -0.4921875,
+        0.09375,
+        -0.8515625,
+        1.7578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 3
+    },
+    "0272_20160521_145117_858": {
+      "scene_id": "0272_20160521_145117_858",
+      "burst_frame_count": 2,
+      "frame_indices": [
+        0,
+        1
+      ],
+      "rgb2rgb_matrix": [
+        1.703125,
+        -0.5859375,
+        -0.125,
+        -0.3046875,
+        1.796875,
+        -0.4921875,
+        0.09375,
+        -0.8515625,
+        1.7578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 2
+    },
+    "0382_20150912_125455_388": {
+      "scene_id": "0382_20150912_125455_388",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.6171875,
+        -0.7734375,
+        0.15625,
+        -0.34375,
+        1.40625,
+        -0.0625,
+        -0.03125,
+        -0.6640625,
+        1.6953125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0382_20150912_130914_161": {
+      "scene_id": "0382_20150912_130914_161",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0382_20150912_131056_666": {
+      "scene_id": "0382_20150912_131056_666",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.5703125,
+        -0.5390625,
+        -0.03125,
+        -0.265625,
+        1.3984375,
+        -0.1328125,
+        -0.015625,
+        -0.5859375,
+        1.609375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0382_20150913_115214_654": {
+      "scene_id": "0382_20150913_115214_654",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0382_20150924_093447_259": {
+      "scene_id": "0382_20150924_093447_259",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.796875,
+        -0.78125,
+        -0.0078125,
+        -0.2734375,
+        1.3515625,
+        -0.078125,
+        0.0078125,
+        -0.8828125,
+        1.875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0543_20150918_131451_875": {
+      "scene_id": "0543_20150918_131451_875",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.7109375,
+        -0.6171875,
+        -0.09375,
+        -0.296875,
+        1.703125,
+        -0.40625,
+        0.0703125,
+        -0.8203125,
+        1.7421875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0543_20150918_143723_450": {
+      "scene_id": "0543_20150918_143723_450",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.7265625,
+        -0.6875,
+        -0.0390625,
+        -0.28125,
+        1.5,
+        -0.21875,
+        0.0234375,
+        -0.7265625,
+        1.703125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0543_20150918_175650_498": {
+      "scene_id": "0543_20150918_175650_498",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.59375,
+        -0.5703125,
+        -0.0234375,
+        -0.203125,
+        1.4765625,
+        -0.2734375,
+        0.0703125,
+        -0.765625,
+        1.6953125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0543_20150918_185854_904": {
+      "scene_id": "0543_20150918_185854_904",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0543_20150918_191324_709": {
+      "scene_id": "0543_20150918_191324_709",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.6484375,
+        -0.6328125,
+        -0.0234375,
+        -0.2734375,
+        1.40625,
+        -0.1328125,
+        -0.0078125,
+        -0.640625,
+        1.6484375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0543_20150918_192012_043": {
+      "scene_id": "0543_20150918_192012_043",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.5703125,
+        -0.5390625,
+        -0.03125,
+        -0.265625,
+        1.3984375,
+        -0.1328125,
+        -0.015625,
+        -0.5859375,
+        1.609375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0919_20150905_181412_593": {
+      "scene_id": "0919_20150905_181412_593",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.6796875,
+        -0.875,
+        0.1953125,
+        -0.2890625,
+        1.359375,
+        -0.0703125,
+        0.078125,
+        -0.7265625,
+        1.640625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0919_20150906_130312_427": {
+      "scene_id": "0919_20150906_130312_427",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.703125,
+        -0.5859375,
+        -0.1171875,
+        -0.3046875,
+        1.7734375,
+        -0.4765625,
+        0.09375,
+        -0.84375,
+        1.7578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0919_20150906_172244_696": {
+      "scene_id": "0919_20150906_172244_696",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.71875,
+        -0.671875,
+        -0.0546875,
+        -0.265625,
+        1.5625,
+        -0.296875,
+        0.0625,
+        -0.7578125,
+        1.6953125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0919_20150906_192348_560": {
+      "scene_id": "0919_20150906_192348_560",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.5703125,
+        -0.5390625,
+        -0.03125,
+        -0.2421875,
+        1.3984375,
+        -0.1640625,
+        0.015625,
+        -0.5859375,
+        1.578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0919_20150906_193146_584": {
+      "scene_id": "0919_20150906_193146_584",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.6953125,
+        -0.6796875,
+        -0.015625,
+        -0.2421875,
+        1.4140625,
+        -0.171875,
+        0.03125,
+        -0.6640625,
+        1.6328125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "0919_20150910_131720_137": {
+      "scene_id": "0919_20150910_131720_137",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.703125,
+        -0.5859375,
+        -0.125,
+        -0.3046875,
+        1.796875,
+        -0.4921875,
+        0.09375,
+        -0.8515625,
+        1.7578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "0919_20150910_144305_624": {
+      "scene_id": "0919_20150910_144305_624",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "33TJ_20150606_190715_559": {
+      "scene_id": "33TJ_20150606_190715_559",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150606_224837_294": {
+      "scene_id": "33TJ_20150606_224837_294",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.3515625,
+        -0.421875,
+        0.0703125,
+        -0.1328125,
+        1.1328125,
+        0.0,
+        0.0546875,
+        -0.65625,
+        1.6015625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150607_135208_428": {
+      "scene_id": "33TJ_20150607_135208_428",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.9375,
+        -0.8984375,
+        -0.0390625,
+        -0.203125,
+        1.4921875,
+        -0.2890625,
+        0.015625,
+        -0.6015625,
+        1.5859375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150612_193954_263": {
+      "scene_id": "33TJ_20150612_193954_263",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150612_201525_012": {
+      "scene_id": "33TJ_20150612_201525_012",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150612_205903_877": {
+      "scene_id": "33TJ_20150612_205903_877",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.625,
+        -0.640625,
+        0.0234375,
+        -0.2109375,
+        1.375,
+        -0.1640625,
+        0.0234375,
+        -0.703125,
+        1.6796875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150613_161602_882": {
+      "scene_id": "33TJ_20150613_161602_882",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.875,
+        -0.84375,
+        -0.0234375,
+        -0.2265625,
+        1.5,
+        -0.2734375,
+        0.0078125,
+        -0.65625,
+        1.6484375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150615_050210_628": {
+      "scene_id": "33TJ_20150615_050210_628",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.6484375,
+        -0.6640625,
+        0.015625,
+        -0.21875,
+        1.390625,
+        -0.171875,
+        0.015625,
+        -0.703125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150615_151529_869": {
+      "scene_id": "33TJ_20150615_151529_869",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150615_190619_266": {
+      "scene_id": "33TJ_20150615_190619_266",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150625_053111_880": {
+      "scene_id": "33TJ_20150625_053111_880",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.9296875,
+        -0.9296875,
+        0.0,
+        -0.21875,
+        1.4921875,
+        -0.2734375,
+        0.015625,
+        -0.578125,
+        1.5546875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150626_104554_024": {
+      "scene_id": "33TJ_20150626_104554_024",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7265625,
+        -0.75,
+        0.0234375,
+        -0.3046875,
+        1.375,
+        -0.078125,
+        -0.0546875,
+        -1.0625,
+        2.1171875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150626_164139_926": {
+      "scene_id": "33TJ_20150626_164139_926",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150722_171315_319": {
+      "scene_id": "33TJ_20150722_171315_319",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.765625,
+        -0.7734375,
+        0.0078125,
+        -0.265625,
+        1.5078125,
+        -0.2421875,
+        0.0,
+        -0.734375,
+        1.734375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150723_184246_613": {
+      "scene_id": "33TJ_20150723_184246_613",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.921875,
+        -0.890625,
+        -0.0390625,
+        -0.2109375,
+        1.4921875,
+        -0.28125,
+        0.015625,
+        -0.6171875,
+        1.6015625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150729_181237_134": {
+      "scene_id": "33TJ_20150729_181237_134",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150731_214303_007": {
+      "scene_id": "33TJ_20150731_214303_007",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.375,
+        -0.4375,
+        0.0703125,
+        -0.140625,
+        1.140625,
+        0.0,
+        0.046875,
+        -0.671875,
+        1.6328125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150810_140637_256": {
+      "scene_id": "33TJ_20150810_140637_256",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.8828125,
+        -0.859375,
+        -0.03125,
+        -0.21875,
+        1.5,
+        -0.2734375,
+        0.0078125,
+        -0.640625,
+        1.6328125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150810_194922_367": {
+      "scene_id": "33TJ_20150810_194922_367",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150817_213745_517": {
+      "scene_id": "33TJ_20150817_213745_517",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150819_114528_402": {
+      "scene_id": "33TJ_20150819_114528_402",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150820_174443_599": {
+      "scene_id": "33TJ_20150820_174443_599",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150820_190702_015": {
+      "scene_id": "33TJ_20150820_190702_015",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "33TJ_20150822_185205_562": {
+      "scene_id": "33TJ_20150822_185205_562",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "4742_20150918_130425_235": {
+      "scene_id": "4742_20150918_130425_235",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.71875,
+        -0.671875,
+        -0.0546875,
+        -0.2890625,
+        1.5625,
+        -0.2734375,
+        0.0390625,
+        -0.7578125,
+        1.71875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "4742_20150918_185419_875": {
+      "scene_id": "4742_20150918_185419_875",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "4742_20150918_185622_484": {
+      "scene_id": "4742_20150918_185622_484",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "4742_20150918_190040_826": {
+      "scene_id": "4742_20150918_190040_826",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "4742_20150918_190218_179": {
+      "scene_id": "4742_20150918_190218_179",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "4742_20150919_084910_107": {
+      "scene_id": "4742_20150919_084910_107",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.703125,
+        -0.59375,
+        -0.109375,
+        -0.3046875,
+        1.7578125,
+        -0.4609375,
+        0.0859375,
+        -0.8359375,
+        1.7578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "47L8_20150430_163434_188": {
+      "scene_id": "47L8_20150430_163434_188",
+      "burst_frame_count": 6,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rgb2rgb_matrix": [
+        1.9375,
+        -0.8984375,
+        -0.0390625,
+        -0.203125,
+        1.4921875,
+        -0.2890625,
+        0.015625,
+        -0.609375,
+        1.59375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 6
+    },
+    "47L8_20150518_144020_604": {
+      "scene_id": "47L8_20150518_144020_604",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.90625,
+        -0.875,
+        -0.03125,
+        -0.2109375,
+        1.4921875,
+        -0.28125,
+        0.015625,
+        -0.625,
+        1.609375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "47L8_20150630_191231_508": {
+      "scene_id": "47L8_20150630_191231_508",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.84375,
+        -0.8203125,
+        -0.0234375,
+        -0.234375,
+        1.5,
+        -0.265625,
+        0.0078125,
+        -0.6796875,
+        1.671875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "47L8_20150630_200940_224": {
+      "scene_id": "47L8_20150630_200940_224",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "47L8_20150701_154636_066": {
+      "scene_id": "47L8_20150701_154636_066",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "4KK2_20150823_152106_985": {
+      "scene_id": "4KK2_20150823_152106_985",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7265625,
+        -0.75,
+        0.0234375,
+        -0.3046875,
+        1.375,
+        -0.078125,
+        -0.0546875,
+        -1.0625,
+        2.1171875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "4KK2_20150829_162922_083": {
+      "scene_id": "4KK2_20150829_162922_083",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "4KK2_20150906_172222_214": {
+      "scene_id": "4KK2_20150906_172222_214",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7109375,
+        -0.7890625,
+        0.078125,
+        -0.28125,
+        1.5,
+        -0.21875,
+        -0.015625,
+        -0.7734375,
+        1.7890625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "4KK2_20150910_131804_951": {
+      "scene_id": "4KK2_20150910_131804_951",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.875,
+        -0.8515625,
+        -0.0234375,
+        -0.2265625,
+        1.5,
+        -0.2734375,
+        0.0078125,
+        -0.6484375,
+        1.640625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "4KK2_20150910_145708_024": {
+      "scene_id": "4KK2_20150910_145708_024",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.921875,
+        -0.890625,
+        -0.0390625,
+        -0.2109375,
+        1.4921875,
+        -0.28125,
+        0.015625,
+        -0.6171875,
+        1.6015625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "4WBR_20150516_112748_501": {
+      "scene_id": "4WBR_20150516_112748_501",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.9375,
+        -0.8984375,
+        -0.0390625,
+        -0.203125,
+        1.4921875,
+        -0.2890625,
+        0.015625,
+        -0.6015625,
+        1.5859375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "4WBR_20150516_120057_166": {
+      "scene_id": "4WBR_20150516_120057_166",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7265625,
+        -0.75,
+        0.0234375,
+        -0.3046875,
+        1.375,
+        -0.078125,
+        -0.0546875,
+        -1.0625,
+        2.1171875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5066_20151225_152852_273": {
+      "scene_id": "5066_20151225_152852_273",
+      "burst_frame_count": 4,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rgb2rgb_matrix": [
+        1.703125,
+        -0.5859375,
+        -0.125,
+        -0.3046875,
+        1.796875,
+        -0.4921875,
+        0.09375,
+        -0.8515625,
+        1.7578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 4
+    },
+    "5066_20151225_161522_927": {
+      "scene_id": "5066_20151225_161522_927",
+      "burst_frame_count": 8,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rgb2rgb_matrix": [
+        1.703125,
+        -0.5859375,
+        -0.125,
+        -0.3046875,
+        1.796875,
+        -0.4921875,
+        0.09375,
+        -0.8515625,
+        1.7578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 8
+    },
+    "5066_20160413_170521_051": {
+      "scene_id": "5066_20160413_170521_051",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "5066_20160413_171343_904": {
+      "scene_id": "5066_20160413_171343_904",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.703125,
+        -0.5859375,
+        -0.125,
+        -0.3046875,
+        1.796875,
+        -0.4921875,
+        0.09375,
+        -0.8515625,
+        1.7578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "5066_20160504_181920_148": {
+      "scene_id": "5066_20160504_181920_148",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "5066_20160504_184741_899": {
+      "scene_id": "5066_20160504_184741_899",
+      "burst_frame_count": 7,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 7
+    },
+    "5066_20160721_183005_439": {
+      "scene_id": "5066_20160721_183005_439",
+      "burst_frame_count": 5,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.7265625,
+        -0.0078125,
+        -0.28125,
+        1.4140625,
+        -0.140625,
+        0.0078125,
+        -0.6953125,
+        1.6875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 5
+    },
+    "5066_20160722_183026_986": {
+      "scene_id": "5066_20160722_183026_986",
+      "burst_frame_count": 3,
+      "frame_indices": [
+        0,
+        1,
+        2
+      ],
+      "rgb2rgb_matrix": [
+        1.7109375,
+        -0.609375,
+        -0.1015625,
+        -0.296875,
+        1.71875,
+        -0.4140625,
+        0.078125,
+        -0.8203125,
+        1.7421875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 3
+    },
+    "5a9e_20141005_140124_873": {
+      "scene_id": "5a9e_20141005_140124_873",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5a9e_20141006_102246_788": {
+      "scene_id": "5a9e_20141006_102246_788",
+      "burst_frame_count": 6,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 6
+    },
+    "5a9e_20141007_135000_213": {
+      "scene_id": "5a9e_20141007_135000_213",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5a9e_20141007_173502_483": {
+      "scene_id": "5a9e_20141007_173502_483",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5a9e_20141007_173602_240": {
+      "scene_id": "5a9e_20141007_173602_240",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5a9e_20141010_173648_475": {
+      "scene_id": "5a9e_20141010_173648_475",
+      "burst_frame_count": 6,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 6
+    },
+    "5a9e_20141010_180937_237": {
+      "scene_id": "5a9e_20141010_180937_237",
+      "burst_frame_count": 6,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 6
+    },
+    "5a9e_20150328_160520_398": {
+      "scene_id": "5a9e_20150328_160520_398",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5a9e_20150328_171926_643": {
+      "scene_id": "5a9e_20150328_171926_643",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5a9e_20150328_173812_141": {
+      "scene_id": "5a9e_20150328_173812_141",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5a9e_20150403_093136_401": {
+      "scene_id": "5a9e_20150403_093136_401",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5a9e_20150403_162152_482": {
+      "scene_id": "5a9e_20150403_162152_482",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5a9e_20150403_181327_943": {
+      "scene_id": "5a9e_20150403_181327_943",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "5a9e_20150404_132155_318": {
+      "scene_id": "5a9e_20150404_132155_318",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6FHF_20150303_115050_790": {
+      "scene_id": "6FHF_20150303_115050_790",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.78125,
+        -0.7734375,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.71875,
+        1.71875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6FHF_20150307_154113_351": {
+      "scene_id": "6FHF_20150307_154113_351",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.8984375,
+        -0.8671875,
+        -0.03125,
+        -0.21875,
+        1.4921875,
+        -0.2734375,
+        0.015625,
+        -0.640625,
+        1.625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6FHF_20150307_215759_906": {
+      "scene_id": "6FHF_20150307_215759_906",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.3515625,
+        -0.421875,
+        0.0703125,
+        -0.1328125,
+        1.1328125,
+        0.0,
+        0.0546875,
+        -0.65625,
+        1.6015625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6FHF_20150308_130849_627": {
+      "scene_id": "6FHF_20150308_130849_627",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890625,
+        -0.859375,
+        -0.03125,
+        -0.21875,
+        1.5,
+        -0.2734375,
+        0.015625,
+        -0.640625,
+        1.625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150307_163718_374": {
+      "scene_id": "6G7M_20150307_163718_374",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.9140625,
+        -0.8828125,
+        -0.03125,
+        -0.2109375,
+        1.4921875,
+        -0.28125,
+        0.015625,
+        -0.625,
+        1.609375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150307_164205_458": {
+      "scene_id": "6G7M_20150307_164205_458",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.875,
+        -0.8515625,
+        -0.0234375,
+        -0.2265625,
+        1.5,
+        -0.2734375,
+        0.0078125,
+        -0.65625,
+        1.640625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150314_153413_862": {
+      "scene_id": "6G7M_20150314_153413_862",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150321_133419_065": {
+      "scene_id": "6G7M_20150321_133419_065",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7890625,
+        -0.78125,
+        -0.0078125,
+        -0.25,
+        1.5078125,
+        -0.2578125,
+        0.0078125,
+        -0.71875,
+        1.7109375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150321_145055_658": {
+      "scene_id": "6G7M_20150321_145055_658",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150321_151858_636": {
+      "scene_id": "6G7M_20150321_151858_636",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150321_151956_104": {
+      "scene_id": "6G7M_20150321_151956_104",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150325_113420_008": {
+      "scene_id": "6G7M_20150325_113420_008",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150328_160426_633": {
+      "scene_id": "6G7M_20150328_160426_633",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.8984375,
+        -0.8671875,
+        -0.03125,
+        -0.21875,
+        1.4921875,
+        -0.28125,
+        0.015625,
+        -0.6328125,
+        1.6171875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150328_170747_463": {
+      "scene_id": "6G7M_20150328_170747_463",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.9296875,
+        -0.9296875,
+        0.0,
+        -0.21875,
+        1.4921875,
+        -0.2734375,
+        0.015625,
+        -0.578125,
+        1.5546875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150403_152401_583": {
+      "scene_id": "6G7M_20150403_152401_583",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.8671875,
+        -0.84375,
+        -0.0234375,
+        -0.2265625,
+        1.5,
+        -0.2734375,
+        0.0078125,
+        -0.65625,
+        1.6484375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150403_174605_886": {
+      "scene_id": "6G7M_20150403_174605_886",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.65625,
+        -0.8046875,
+        0.140625,
+        -0.3046875,
+        1.4921875,
+        -0.1875,
+        -0.03125,
+        -0.796875,
+        1.828125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150403_175442_492": {
+      "scene_id": "6G7M_20150403_175442_492",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.765625,
+        -0.7578125,
+        -0.0078125,
+        -0.2578125,
+        1.5,
+        -0.2421875,
+        0.0078125,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150404_121844_208": {
+      "scene_id": "6G7M_20150404_121844_208",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.65625,
+        -0.8046875,
+        0.140625,
+        -0.3046875,
+        1.4921875,
+        -0.1875,
+        -0.03125,
+        -0.796875,
+        1.828125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 3,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150404_130348_582": {
+      "scene_id": "6G7M_20150404_130348_582",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150404_132319_709": {
+      "scene_id": "6G7M_20150404_132319_709",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.671875,
+        -0.7890625,
+        0.1171875,
+        -0.3046875,
+        1.46875,
+        -0.1640625,
+        -0.03125,
+        -0.859375,
+        1.890625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150404_132758_328": {
+      "scene_id": "6G7M_20150404_132758_328",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.8515625,
+        -0.828125,
+        -0.0234375,
+        -0.234375,
+        1.5,
+        -0.265625,
+        0.0078125,
+        -0.671875,
+        1.6640625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150410_063210_560": {
+      "scene_id": "6G7M_20150410_063210_560",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.9296875,
+        -0.9296875,
+        0.0,
+        -0.21875,
+        1.4921875,
+        -0.2734375,
+        0.015625,
+        -0.578125,
+        1.5546875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150411_121953_732": {
+      "scene_id": "6G7M_20150411_121953_732",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150415_183910_626": {
+      "scene_id": "6G7M_20150415_183910_626",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150415_185322_439": {
+      "scene_id": "6G7M_20150415_185322_439",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.65625,
+        -0.8046875,
+        0.140625,
+        -0.3046875,
+        1.4921875,
+        -0.1875,
+        -0.03125,
+        -0.796875,
+        1.828125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150417_063859_191": {
+      "scene_id": "6G7M_20150417_063859_191",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "6G7M_20150421_121002_835": {
+      "scene_id": "6G7M_20150421_121002_835",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "9bf4_20150824_210544_967": {
+      "scene_id": "9bf4_20150824_210544_967",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.3359375,
+        -0.4375,
+        0.1015625,
+        -0.2578125,
+        1.1875,
+        0.078125,
+        -0.015625,
+        -0.84375,
+        1.8671875
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20141007_235657_307": {
+      "scene_id": "c1b1_20141007_235657_307",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.8671,
+        -0.7343000174,
+        -0.1405999959,
+        -0.4842999876,
+        1.8125,
+        -0.3280999959,
+        -0.1171000004,
+        -0.7186999917,
+        1.835899949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150109_171200_810": {
+      "scene_id": "c1b1_20150109_171200_810",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150222_151204_652": {
+      "scene_id": "c1b1_20150222_151204_652",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150226_144326_422": {
+      "scene_id": "c1b1_20150226_144326_422",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150408_154240_395": {
+      "scene_id": "c1b1_20150408_154240_395",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.890599966,
+        -0.6796000004,
+        -0.2108999938,
+        -0.1796000004,
+        1.6171,
+        -0.4453000128,
+        0.0,
+        -0.5234000087,
+        1.523399949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150408_183259_217": {
+      "scene_id": "c1b1_20150408_183259_217",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.976500034,
+        -0.882799983,
+        -0.08590000123,
+        -0.3515000045,
+        1.671800017,
+        -0.3203000128,
+        -0.03119999915,
+        -0.6093000174,
+        1.640599966
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150424_191810_374": {
+      "scene_id": "c1b1_20150424_191810_374",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.8671,
+        -0.7343000174,
+        -0.1405999959,
+        -0.4842999876,
+        1.8125,
+        -0.3280999959,
+        -0.1171000004,
+        -0.7186999917,
+        1.835899949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150424_192545_763": {
+      "scene_id": "c1b1_20150424_192545_763",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.8671,
+        -0.7343000174,
+        -0.1405999959,
+        -0.4842999876,
+        1.8125,
+        -0.3280999959,
+        -0.1171000004,
+        -0.7186999917,
+        1.835899949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150424_192800_654": {
+      "scene_id": "c1b1_20150424_192800_654",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.8671,
+        -0.7343000174,
+        -0.1405999959,
+        -0.4842999876,
+        1.8125,
+        -0.3280999959,
+        -0.1171000004,
+        -0.7186999917,
+        1.835899949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150424_201100_596": {
+      "scene_id": "c1b1_20150424_201100_596",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.875,
+        -0.7421000004,
+        -0.1327999979,
+        -0.4686999917,
+        1.796800017,
+        -0.3203000128,
+        -0.1093000025,
+        -0.7109000087,
+        1.820299983
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150424_203526_981": {
+      "scene_id": "c1b1_20150424_203526_981",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.9375,
+        -0.8281000257,
+        -0.1093000025,
+        -0.3984000087,
+        1.718700051,
+        -0.3203000128,
+        -0.0625,
+        -0.6484000087,
+        1.710899949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c1b1_20150424_203727_155": {
+      "scene_id": "c1b1_20150424_203727_155",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        2.015599966,
+        -0.9296000004,
+        -0.0781000033,
+        -0.3125,
+        1.632799983,
+        -0.3203000128,
+        -0.007799999788,
+        -0.5781000257,
+        1.585899949
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "c483_20150901_105412_265": {
+      "scene_id": "c483_20150901_105412_265",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.671875,
+        -0.4296875,
+        -0.2421875,
+        -0.1640625,
+        1.5859375,
+        -0.421875,
+        0.15625,
+        -1.046875,
+        1.8828125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "J6ZC_20150408_180542_401": {
+      "scene_id": "J6ZC_20150408_180542_401",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.78125,
+        0.0390625,
+        -0.2734375,
+        1.5078125,
+        -0.234375,
+        -0.0078125,
+        -0.75,
+        1.7578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "J6ZC_20150408_183124_341": {
+      "scene_id": "J6ZC_20150408_183124_341",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.703125,
+        -0.7734375,
+        0.0703125,
+        -0.3046875,
+        1.421875,
+        -0.1171875,
+        -0.046875,
+        -0.9609375,
+        2.0078125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 1,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "J6ZC_20150408_183238_027": {
+      "scene_id": "J6ZC_20150408_183238_027",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.734375,
+        -0.78125,
+        0.0390625,
+        -0.2734375,
+        1.5078125,
+        -0.234375,
+        -0.0078125,
+        -0.75,
+        1.7578125
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    },
+    "JN34_20150319_183334_317": {
+      "scene_id": "JN34_20150319_183334_317",
+      "burst_frame_count": 6,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rgb2rgb_matrix": [
+        1.7734375,
+        -0.765625,
+        -0.0078125,
+        -0.2578125,
+        1.5078125,
+        -0.25,
+        0.0,
+        -0.7265625,
+        1.7265625
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 0,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 6
+    },
+    "JN34_20150328_181324_374": {
+      "scene_id": "JN34_20150328_181324_374",
+      "burst_frame_count": 10,
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb2rgb_matrix": [
+        1.9375,
+        -0.8984375,
+        -0.0390625,
+        -0.203125,
+        1.4921875,
+        -0.2890625,
+        0.015625,
+        -0.6015625,
+        1.5859375
+      ],
+      "rgb2rgb_error": null,
+      "google_2017_reference_index_diagnostic_only": 2,
+      "reference_index_is_model_input": false,
+      "lens_map_count": 10
+    }
+  }
+}

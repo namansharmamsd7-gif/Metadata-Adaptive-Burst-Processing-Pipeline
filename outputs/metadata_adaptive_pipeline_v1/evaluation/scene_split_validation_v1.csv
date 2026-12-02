@@ -1,0 +1,9 @@
+﻿check,result,expected,passed
+total_scenes,153,153,True
+train_count,107,107,True
+validation_count,23,23,True
+test_count,23,23,True
+unique_scene_assignment,153,153,True
+no_development_scene_in_val_or_test,0,0,True
+crop_mismatch_scenes_flagged,3,3,True
+all_source_files_present,0,0,True

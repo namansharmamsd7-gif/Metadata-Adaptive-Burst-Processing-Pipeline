@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-25T20:07:09.297115+00:00",
+  "manifest_scene_count": 153,
+  "selected_splits": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "selected_scene_count": 153,
+  "eligible_scene_count": 150,
+  "excluded_scene_count": 3,
+  "reference_policy": "metadata",
+  "status_counts_this_run": {
+    "SUCCESS": 150
+  },
+  "status_csv": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\alignment_metadata_v1\\_batch_v1\\batch_alignment_status_v1.csv",
+  "scene_logs_directory": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\mfa_datasets_v1\\alignment_metadata_v1\\_batch_v1\\scene_logs",
+  "note": "Test-split MFA is deterministic preprocessing only; do not use test scenes for tuning or model selection."
+}

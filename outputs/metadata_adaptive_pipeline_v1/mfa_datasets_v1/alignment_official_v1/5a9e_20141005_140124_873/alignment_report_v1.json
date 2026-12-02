@@ -1,0 +1,475 @@
+{
+  "pipeline": "metadata_adaptive_pipeline_v1",
+  "script_version": "align_burst_v1.0.0",
+  "scene_id": "5a9e_20141005_140124_873",
+  "split": "validation",
+  "burst_length": 10,
+  "official_reference": {
+    "index": 1,
+    "file": "payload_N001.dng"
+  },
+  "metadata_candidate": {
+    "index": 0,
+    "file": "payload_N000.dng"
+  },
+  "selected_reference": {
+    "policy": "official",
+    "index": 1,
+    "file": "payload_N001.dng"
+  },
+  "all_frames_have_noise_profile": false,
+  "packed_shape": [
+    1232,
+    1640,
+    4
+  ],
+  "canonical_channel_order": [
+    "R",
+    "G_on_R_row",
+    "G_on_B_row",
+    "B"
+  ],
+  "decode_info": [
+    {
+      "raw_shape": [
+        2464,
+        3280
+      ],
+      "packed_shape": [
+        1232,
+        1640,
+        4
+      ],
+      "cfa_tile_labels_row_major": [
+        "R",
+        "G",
+        "G",
+        "B"
+      ],
+      "canonical_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "black_level_per_channel": [
+        64.0,
+        64.0,
+        64.0,
+        64.0
+      ],
+      "white_level": 1023.0,
+      "invalid_raw_pixel_count": 12600
+    },
+    {
+      "raw_shape": [
+        2464,
+        3280
+      ],
+      "packed_shape": [
+        1232,
+        1640,
+        4
+      ],
+      "cfa_tile_labels_row_major": [
+        "R",
+        "G",
+        "G",
+        "B"
+      ],
+      "canonical_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "black_level_per_channel": [
+        64.0,
+        64.0,
+        64.0,
+        64.0
+      ],
+      "white_level": 1023.0,
+      "invalid_raw_pixel_count": 12461
+    },
+    {
+      "raw_shape": [
+        2464,
+        3280
+      ],
+      "packed_shape": [
+        1232,
+        1640,
+        4
+      ],
+      "cfa_tile_labels_row_major": [
+        "R",
+        "G",
+        "G",
+        "B"
+      ],
+      "canonical_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "black_level_per_channel": [
+        64.0,
+        64.0,
+        64.0,
+        64.0
+      ],
+      "white_level": 1023.0,
+      "invalid_raw_pixel_count": 12490
+    },
+    {
+      "raw_shape": [
+        2464,
+        3280
+      ],
+      "packed_shape": [
+        1232,
+        1640,
+        4
+      ],
+      "cfa_tile_labels_row_major": [
+        "R",
+        "G",
+        "G",
+        "B"
+      ],
+      "canonical_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "black_level_per_channel": [
+        64.0,
+        64.0,
+        64.0,
+        64.0
+      ],
+      "white_level": 1023.0,
+      "invalid_raw_pixel_count": 12420
+    },
+    {
+      "raw_shape": [
+        2464,
+        3280
+      ],
+      "packed_shape": [
+        1232,
+        1640,
+        4
+      ],
+      "cfa_tile_labels_row_major": [
+        "R",
+        "G",
+        "G",
+        "B"
+      ],
+      "canonical_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "black_level_per_channel": [
+        64.0,
+        64.0,
+        64.0,
+        64.0
+      ],
+      "white_level": 1023.0,
+      "invalid_raw_pixel_count": 12340
+    },
+    {
+      "raw_shape": [
+        2464,
+        3280
+      ],
+      "packed_shape": [
+        1232,
+        1640,
+        4
+      ],
+      "cfa_tile_labels_row_major": [
+        "R",
+        "G",
+        "G",
+        "B"
+      ],
+      "canonical_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "black_level_per_channel": [
+        64.0,
+        64.0,
+        64.0,
+        64.0
+      ],
+      "white_level": 1023.0,
+      "invalid_raw_pixel_count": 12547
+    },
+    {
+      "raw_shape": [
+        2464,
+        3280
+      ],
+      "packed_shape": [
+        1232,
+        1640,
+        4
+      ],
+      "cfa_tile_labels_row_major": [
+        "R",
+        "G",
+        "G",
+        "B"
+      ],
+      "canonical_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "black_level_per_channel": [
+        64.0,
+        64.0,
+        64.0,
+        64.0
+      ],
+      "white_level": 1023.0,
+      "invalid_raw_pixel_count": 12609
+    },
+    {
+      "raw_shape": [
+        2464,
+        3280
+      ],
+      "packed_shape": [
+        1232,
+        1640,
+        4
+      ],
+      "cfa_tile_labels_row_major": [
+        "R",
+        "G",
+        "G",
+        "B"
+      ],
+      "canonical_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "black_level_per_channel": [
+        64.0,
+        64.0,
+        64.0,
+        64.0
+      ],
+      "white_level": 1023.0,
+      "invalid_raw_pixel_count": 12780
+    },
+    {
+      "raw_shape": [
+        2464,
+        3280
+      ],
+      "packed_shape": [
+        1232,
+        1640,
+        4
+      ],
+      "cfa_tile_labels_row_major": [
+        "R",
+        "G",
+        "G",
+        "B"
+      ],
+      "canonical_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "black_level_per_channel": [
+        64.0,
+        64.0,
+        64.0,
+        64.0
+      ],
+      "white_level": 1023.0,
+      "invalid_raw_pixel_count": 12779
+    },
+    {
+      "raw_shape": [
+        2464,
+        3280
+      ],
+      "packed_shape": [
+        1232,
+        1640,
+        4
+      ],
+      "cfa_tile_labels_row_major": [
+        "R",
+        "G",
+        "G",
+        "B"
+      ],
+      "canonical_positions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "black_level_per_channel": [
+        64.0,
+        64.0,
+        64.0,
+        64.0
+      ],
+      "white_level": 1023.0,
+      "invalid_raw_pixel_count": 100729
+    }
+  ],
+  "alignment_methods": {
+    "global_phase_translation": 9,
+    "identity": 1
+  },
+  "mean_valid_fraction": 0.9917771024707,
+  "outputs": [
+    "aligned_burst_v1.npz",
+    "alignment_frame_diagnostics_v1.csv",
+    "alignment_report_v1.json"
+  ],
+  "warning": "Smoke-test output only. Inspect diagnostics and overlays before scaling. Dense flow and phase-correlation directions must be visually validated."
+}

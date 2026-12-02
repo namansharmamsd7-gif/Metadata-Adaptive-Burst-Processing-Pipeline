@@ -1,0 +1,19 @@
+{
+  "post_sr_native_resolution_metrics": {
+    "scene_id": "0039_20141009_180342_102",
+    "sr_method": "Real-ESRGAN x2plus",
+    "sr_width": 8416,
+    "sr_height": 6240,
+    "sr_processing_seconds": 394.6209,
+    "comparison_resolution": "4208x3120 (SR output downsampled with INTER_AREA)",
+    "reference": "original results_20171023 merged.dng, registered/exposure-mapped to metadata reference, tone-mapped to sRGB",
+    "exposure_scale_status": "IDENTITY_SAME_REFERENCE",
+    "native_mae": 0.018358082313890665,
+    "native_mse": 0.00044782011970765083,
+    "native_rmse": 0.021161760789396775,
+    "native_psnr_db": 33.48896398292229,
+    "native_ssim": 0.9714338225519297,
+    "valid_pixels": 13099664
+  },
+  "interpretation": "Metrics compare the SR image after downsampling back to native resolution; they do not establish true high-resolution reconstruction accuracy."
+}

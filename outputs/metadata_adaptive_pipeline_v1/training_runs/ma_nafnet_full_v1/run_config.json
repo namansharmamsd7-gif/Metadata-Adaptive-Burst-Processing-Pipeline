@@ -1,0 +1,62 @@
+{
+  "args": {
+    "project_root": ".",
+    "data_root": "outputs/metadata_adaptive_pipeline_v1/training_data_v1",
+    "model_file": "metadata_adaptive_pipeline_v1/scripts/ma_nafnet_v1.py",
+    "output_root": "outputs/metadata_adaptive_pipeline_v1/training_runs",
+    "run_name": "ma_nafnet_full_v1",
+    "ablation": "full",
+    "epochs": 50,
+    "patch_size": 64,
+    "patches_per_scene": 4,
+    "val_patches_per_scene": 4,
+    "batch_size": 1,
+    "grad_accum": 4,
+    "width": 16,
+    "metadata_hidden_dim": 128,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "seed": 2026,
+    "expected_train_scenes": 104,
+    "expected_validation_scenes": 23,
+    "cache_scenes": 1,
+    "no_amp": false,
+    "resume": true,
+    "smoke_test": false,
+    "device": "cuda"
+  },
+  "device": "cuda",
+  "amp_enabled": true,
+  "metadata_numeric_dim": 39,
+  "camera_vocab_size_train_only": 9,
+  "cfa_vocab_size_train_only": 3,
+  "metadata_preprocessing_fit_scope": "selected-reference metadata rows from train scenes only",
+  "model_config": {
+    "in_channels": 4,
+    "out_channels": 3,
+    "width": 16,
+    "middle_blocks": 2,
+    "encoder_blocks": [
+      1,
+      1
+    ],
+    "decoder_blocks": [
+      1,
+      1
+    ],
+    "metadata_numeric_dim": 39,
+    "camera_vocab_size": 9,
+    "cfa_vocab_size": 3,
+    "metadata_hidden_dim": 128,
+    "enable_mag": true,
+    "enable_spatial_attention": true,
+    "enable_adaptive_router": true,
+    "dropout": 0.0
+  },
+  "train_scene_count": 104,
+  "validation_scene_count": 23,
+  "test_scene_files_opened": 0,
+  "patch_mapping": "packed RAW [y:y+P,x:x+P] maps to RGB/mask [2y:2(y+P),2x:2(x+P)]",
+  "augmentation": "none; CFA sub-plane semantics are preserved"
+}

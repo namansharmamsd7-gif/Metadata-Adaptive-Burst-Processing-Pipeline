@@ -1,0 +1,346 @@
+{
+  "status": "proposed_preprocessing_only_not_approved_for_training",
+  "fit_scope": "train_split_frames_only",
+  "split_scene_counts": {
+    "train": 107,
+    "validation": 23,
+    "test": 23
+  },
+  "candidate_feature_count": 33,
+  "candidate_feature_order": [
+    "log10_exposure_time_s",
+    "log10_iso",
+    "aperture_f_number",
+    "log10_focal_length_mm",
+    "as_shot_neutral_0",
+    "as_shot_neutral_1",
+    "as_shot_neutral_2",
+    "black_level_norm_slot0",
+    "black_level_norm_slot1",
+    "black_level_norm_slot2",
+    "black_level_norm_slot3",
+    "log10_noise_shot_mean",
+    "log1p_noise_read_mean",
+    "lens_map_plane0_mean",
+    "lens_map_plane0_std",
+    "lens_map_plane1_mean",
+    "lens_map_plane1_std",
+    "lens_map_plane2_mean",
+    "lens_map_plane2_std",
+    "lens_map_plane3_mean",
+    "lens_map_plane3_std",
+    "rgb2rgb_0",
+    "rgb2rgb_1",
+    "rgb2rgb_2",
+    "rgb2rgb_3",
+    "rgb2rgb_4",
+    "rgb2rgb_5",
+    "rgb2rgb_6",
+    "rgb2rgb_7",
+    "rgb2rgb_8",
+    "cfa_2310",
+    "cfa_0132",
+    "frame_position"
+  ],
+  "informative_missingness_indicator_count": 6,
+  "informative_missingness_indicators": [
+    "missing__log10_exposure_time_s",
+    "missing__log10_iso",
+    "missing__aperture_f_number",
+    "missing__log10_focal_length_mm",
+    "missing__log10_noise_shot_mean",
+    "missing__log1p_noise_read_mean"
+  ],
+  "constant_missingness_indicators_excluded": [
+    "missing__as_shot_neutral_0",
+    "missing__as_shot_neutral_1",
+    "missing__as_shot_neutral_2",
+    "missing__black_level_norm_slot0",
+    "missing__black_level_norm_slot1",
+    "missing__black_level_norm_slot2",
+    "missing__black_level_norm_slot3",
+    "missing__lens_map_plane0_mean",
+    "missing__lens_map_plane0_std",
+    "missing__lens_map_plane1_mean",
+    "missing__lens_map_plane1_std",
+    "missing__lens_map_plane2_mean",
+    "missing__lens_map_plane2_std",
+    "missing__lens_map_plane3_mean",
+    "missing__lens_map_plane3_std",
+    "missing__rgb2rgb_0",
+    "missing__rgb2rgb_1",
+    "missing__rgb2rgb_2",
+    "missing__rgb2rgb_3",
+    "missing__rgb2rgb_4",
+    "missing__rgb2rgb_5",
+    "missing__rgb2rgb_6",
+    "missing__rgb2rgb_7",
+    "missing__rgb2rgb_8",
+    "missing__cfa_2310",
+    "missing__cfa_0132",
+    "missing__frame_position"
+  ],
+  "proposed_model_input_feature_count": 39,
+  "proposed_model_input_feature_order": [
+    "log10_exposure_time_s",
+    "log10_iso",
+    "aperture_f_number",
+    "log10_focal_length_mm",
+    "as_shot_neutral_0",
+    "as_shot_neutral_1",
+    "as_shot_neutral_2",
+    "black_level_norm_slot0",
+    "black_level_norm_slot1",
+    "black_level_norm_slot2",
+    "black_level_norm_slot3",
+    "log10_noise_shot_mean",
+    "log1p_noise_read_mean",
+    "lens_map_plane0_mean",
+    "lens_map_plane0_std",
+    "lens_map_plane1_mean",
+    "lens_map_plane1_std",
+    "lens_map_plane2_mean",
+    "lens_map_plane2_std",
+    "lens_map_plane3_mean",
+    "lens_map_plane3_std",
+    "rgb2rgb_0",
+    "rgb2rgb_1",
+    "rgb2rgb_2",
+    "rgb2rgb_3",
+    "rgb2rgb_4",
+    "rgb2rgb_5",
+    "rgb2rgb_6",
+    "rgb2rgb_7",
+    "rgb2rgb_8",
+    "cfa_2310",
+    "cfa_0132",
+    "frame_position",
+    "missing__log10_exposure_time_s",
+    "missing__log10_iso",
+    "missing__aperture_f_number",
+    "missing__log10_focal_length_mm",
+    "missing__log10_noise_shot_mean",
+    "missing__log1p_noise_read_mean"
+  ],
+  "imputation": {
+    "method": "training_split_median_per_feature",
+    "medians_fit_on_train_only": {
+      "log10_exposure_time_s": -2.6635710697451698,
+      "log10_iso": 1.7781512503836436,
+      "aperture_f_number": 2.0,
+      "log10_focal_length_mm": 0.5820633490910286,
+      "as_shot_neutral_0": 0.5390625001255103,
+      "as_shot_neutral_1": 1.0,
+      "as_shot_neutral_2": 0.6243900009959168,
+      "black_level_norm_slot0": 0.06256109481915934,
+      "black_level_norm_slot1": 0.06256109481915934,
+      "black_level_norm_slot2": 0.06256109481915934,
+      "black_level_norm_slot3": 0.06256109481915934,
+      "log10_noise_shot_mean": -3.883937540167147,
+      "log1p_noise_read_mean": 1.7320189506720218e-06,
+      "lens_map_plane0_mean": 1.9098062067549693,
+      "lens_map_plane0_std": 0.5525068281858452,
+      "lens_map_plane1_mean": 1.6912114674149594,
+      "lens_map_plane1_std": 0.4209423170741871,
+      "lens_map_plane2_mean": 1.6959553083143624,
+      "lens_map_plane2_std": 0.4285875230917066,
+      "lens_map_plane3_mean": 1.6338266225961537,
+      "lens_map_plane3_std": 0.4223589410526481,
+      "rgb2rgb_0": 1.7734375,
+      "rgb2rgb_1": -0.75,
+      "rgb2rgb_2": -0.0078125,
+      "rgb2rgb_3": -0.2578125,
+      "rgb2rgb_4": 1.5,
+      "rgb2rgb_5": -0.25,
+      "rgb2rgb_6": 0.0,
+      "rgb2rgb_7": -0.7186999917,
+      "rgb2rgb_8": 1.6875,
+      "cfa_2310": 1.0,
+      "cfa_0132": 0.0,
+      "frame_position": 0.5
+    },
+    "apply_before_standardization": true
+  },
+  "standardization": {
+    "method": "z_score",
+    "statistics_fit_on_train_only_after_train_median_imputation": {
+      "log10_exposure_time_s": {
+        "mean_after_train_median_imputation": -2.540103394675051,
+        "std_after_train_median_imputation": 0.7350778207770687
+      },
+      "log10_iso": {
+        "mean_after_train_median_imputation": 1.9653342667480656,
+        "std_after_train_median_imputation": 0.45830244566398515
+      },
+      "aperture_f_number": {
+        "mean_after_train_median_imputation": 2.0461699960469923,
+        "std_after_train_median_imputation": 0.1278136631971968
+      },
+      "log10_focal_length_mm": {
+        "mean_after_train_median_imputation": 0.6086228649669573,
+        "std_after_train_median_imputation": 0.03841665061640879
+      },
+      "as_shot_neutral_0": {
+        "mean_after_train_median_imputation": 0.5805284150983278,
+        "std_after_train_median_imputation": 0.12071404672261758
+      },
+      "as_shot_neutral_1": {
+        "mean_after_train_median_imputation": 1.0012378679370453,
+        "std_after_train_median_imputation": 0.003461393990636328
+      },
+      "as_shot_neutral_2": {
+        "mean_after_train_median_imputation": 0.5863921245227534,
+        "std_after_train_median_imputation": 0.10688979841181397
+      },
+      "black_level_norm_slot0": {
+        "mean_after_train_median_imputation": 0.059991144065061744,
+        "std_after_train_median_imputation": 0.004814941223970398
+      },
+      "black_level_norm_slot1": {
+        "mean_after_train_median_imputation": 0.05995839594436323,
+        "std_after_train_median_imputation": 0.004846181588948271
+      },
+      "black_level_norm_slot2": {
+        "mean_after_train_median_imputation": 0.05995264055988173,
+        "std_after_train_median_imputation": 0.004862236165754016
+      },
+      "black_level_norm_slot3": {
+        "mean_after_train_median_imputation": 0.059988042220227175,
+        "std_after_train_median_imputation": 0.0048167598116843485
+      },
+      "log10_noise_shot_mean": {
+        "mean_after_train_median_imputation": -3.7747990815006993,
+        "std_after_train_median_imputation": 0.3141399745966365
+      },
+      "log1p_noise_read_mean": {
+        "mean_after_train_median_imputation": 8.493502346494744e-06,
+        "std_after_train_median_imputation": 5.598177781038338e-05
+      },
+      "lens_map_plane0_mean": {
+        "mean_after_train_median_imputation": 1.903099908651823,
+        "std_after_train_median_imputation": 0.09029097132590827
+      },
+      "lens_map_plane0_std": {
+        "mean_after_train_median_imputation": 0.5646448761773957,
+        "std_after_train_median_imputation": 0.07572030737225446
+      },
+      "lens_map_plane1_mean": {
+        "mean_after_train_median_imputation": 1.7120346937330895,
+        "std_after_train_median_imputation": 0.06850380239330196
+      },
+      "lens_map_plane1_std": {
+        "mean_after_train_median_imputation": 0.4534592279636339,
+        "std_after_train_median_imputation": 0.07164670240794725
+      },
+      "lens_map_plane2_mean": {
+        "mean_after_train_median_imputation": 1.715296045642689,
+        "std_after_train_median_imputation": 0.06585312721210819
+      },
+      "lens_map_plane2_std": {
+        "mean_after_train_median_imputation": 0.45757844284482124,
+        "std_after_train_median_imputation": 0.06787205330660165
+      },
+      "lens_map_plane3_mean": {
+        "mean_after_train_median_imputation": 1.6500951683281906,
+        "std_after_train_median_imputation": 0.06357006258541273
+      },
+      "lens_map_plane3_std": {
+        "mean_after_train_median_imputation": 0.42375798283808835,
+        "std_after_train_median_imputation": 0.06217539173178403
+      },
+      "rgb2rgb_0": {
+        "mean_after_train_median_imputation": 1.7605127317439664,
+        "std_after_train_median_imputation": 0.13627331017613856
+      },
+      "rgb2rgb_1": {
+        "mean_after_train_median_imputation": -0.7229415143313747,
+        "std_after_train_median_imputation": 0.11676917434783717
+      },
+      "rgb2rgb_2": {
+        "mean_after_train_median_imputation": -0.03858091475403987,
+        "std_after_train_median_imputation": 0.09212943993956124
+      },
+      "rgb2rgb_3": {
+        "mean_after_train_median_imputation": -0.2478394016797482,
+        "std_after_train_median_imputation": 0.06470067727661379
+      },
+      "rgb2rgb_4": {
+        "mean_after_train_median_imputation": 1.4985782534207766,
+        "std_after_train_median_imputation": 0.14719756103805243
+      },
+      "rgb2rgb_5": {
+        "mean_after_train_median_imputation": -0.25212904169527806,
+        "std_after_train_median_imputation": 0.13308350575712352
+      },
+      "rgb2rgb_6": {
+        "mean_after_train_median_imputation": 0.011012395035802728,
+        "std_after_train_median_imputation": 0.0451036073352082
+      },
+      "rgb2rgb_7": {
+        "mean_after_train_median_imputation": -0.70270860570766,
+        "std_after_train_median_imputation": 0.11944424060670833
+      },
+      "rgb2rgb_8": {
+        "mean_after_train_median_imputation": 1.6920846454123821,
+        "std_after_train_median_imputation": 0.12572982703488522
+      },
+      "frame_position": {
+        "mean_after_train_median_imputation": 0.5,
+        "std_after_train_median_imputation": 0.3236575372762597
+      }
+    },
+    "features_to_standardize": [
+      "log10_exposure_time_s",
+      "log10_iso",
+      "aperture_f_number",
+      "log10_focal_length_mm",
+      "as_shot_neutral_0",
+      "as_shot_neutral_1",
+      "as_shot_neutral_2",
+      "black_level_norm_slot0",
+      "black_level_norm_slot1",
+      "black_level_norm_slot2",
+      "black_level_norm_slot3",
+      "log10_noise_shot_mean",
+      "log1p_noise_read_mean",
+      "lens_map_plane0_mean",
+      "lens_map_plane0_std",
+      "lens_map_plane1_mean",
+      "lens_map_plane1_std",
+      "lens_map_plane2_mean",
+      "lens_map_plane2_std",
+      "lens_map_plane3_mean",
+      "lens_map_plane3_std",
+      "rgb2rgb_0",
+      "rgb2rgb_1",
+      "rgb2rgb_2",
+      "rgb2rgb_3",
+      "rgb2rgb_4",
+      "rgb2rgb_5",
+      "rgb2rgb_6",
+      "rgb2rgb_7",
+      "rgb2rgb_8",
+      "frame_position"
+    ],
+    "features_not_to_standardize": [
+      "cfa_2310",
+      "cfa_0132",
+      "missing__log10_exposure_time_s",
+      "missing__log10_iso",
+      "missing__aperture_f_number",
+      "missing__log10_focal_length_mm",
+      "missing__log10_noise_shot_mean",
+      "missing__log1p_noise_read_mean"
+    ],
+    "zero_or_near_zero_variance_features": []
+  },
+  "missingness_policy": "Use the six varying missingness indicators; constant all-zero masks are excluded. Do not confuse a valid numeric zero with a missing value.",
+  "outlier_policy": "flag_for_review_only; no clipping, deletion, or automatic replacement",
+  "weighting_note": "Statistics are frame-weighted across training frames, not scene-balanced.",
+  "important_limitations": [
+    "This is a preprocessing proposal, not a frozen training contract.",
+    "Review outlier records and split-wise distribution differences before approval.",
+    "The two CFA indicators are complementary one-hot indicators and remain unscaled.",
+    "Lens-map planes retain stored order; their physical channel semantics are not asserted here."
+  ]
+}

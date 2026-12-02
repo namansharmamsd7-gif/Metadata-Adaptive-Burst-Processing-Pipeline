@@ -1,0 +1,25 @@
+{
+  "all_four_scene_macro_average_linear": {
+    "linear_mae": 0.00423120842432497,
+    "linear_mse": 9.307202292054958e-05,
+    "linear_rmse": 0.009137440989788075,
+    "linear_psnr_db": 41.28143662468584,
+    "linear_ssim": 0.9814087383659607
+  },
+  "radiometrically_resolved_scene_macro_average_linear": {
+    "linear_mae": 0.00423120842432497,
+    "linear_mse": 9.307202292054958e-05,
+    "linear_rmse": 0.009137440989788075,
+    "linear_psnr_db": 41.28143662468584,
+    "linear_ssim": 0.9814087383659607
+  },
+  "all_four_scene_macro_average_display": {
+    "display_mae": 0.009164877603637584,
+    "display_mse": 0.00022819809613170236,
+    "display_rmse": 0.014975842962668823,
+    "display_psnr_db": 36.5651544203524,
+    "display_ssim": 0.9459831909872021
+  },
+  "scene_count": 4,
+  "radiometrically_resolved_scene_count": 4
+}

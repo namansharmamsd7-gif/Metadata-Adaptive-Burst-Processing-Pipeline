@@ -1,0 +1,73 @@
+{
+  "status": "success",
+  "input_dng": "C:\\Users\\Naman\\Documents\\hdrplus_curated_subset\\results_20171023\\0047_20160609_133132_746\\merged.dng",
+  "output_npy": "C:\\Users\\Naman\\Desktop\\IVP PROJECT\\IVP\\outputs\\metadata_adaptive_pipeline_v1\\inference_v1\\0047_20160609_133132_746\\merged_reference_linear_rgb_v1.npy",
+  "representation": "linear_camera_native_RGB",
+  "conversion": "rawpy visible Bayer decode -> same per-CFA black/white normalization as alignment -> semantic packed planes -> OpenCV bilinear demosaic using MA-NAFNet target-preparation convention",
+  "raw": {
+    "raw_visible_shape_hw": [
+      3036,
+      4048
+    ],
+    "cfa_tile_labels": [
+      [
+        "B",
+        "G"
+      ],
+      [
+        "G",
+        "R"
+      ]
+    ],
+    "packed_channel_order": [
+      "R",
+      "G_on_R_row",
+      "G_on_B_row",
+      "B"
+    ],
+    "black_level_per_channel": [
+      1024.0,
+      1024.0,
+      1024.0,
+      1024.0
+    ],
+    "white_level": 16368.0,
+    "raw_pattern": [
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "color_desc": "RGBG"
+  },
+  "demosaic": {
+    "mosaic_min": 0.0,
+    "mosaic_max": 1.0,
+    "opencv_bayer_code": "COLOR_BayerBG2BGR"
+  },
+  "output": {
+    "shape_hwc": [
+      3036,
+      4048,
+      3
+    ],
+    "dtype": "float32",
+    "min": 0.0,
+    "max": 1.0,
+    "fraction_below_zero": 0.0,
+    "fraction_above_one": 0.0
+  },
+  "postprocessing": {
+    "white_balance": false,
+    "color_matrix": false,
+    "tone_mapping": false,
+    "gamma": false,
+    "clipping_rgb": false,
+    "jpeg": false
+  },
+  "warning": "This creates an RGB comparison reference, not ground-truth colorimetric RGB. Confirm that merged.dng is in the same spatial reference coordinates as the MA-NAFNet input before computing pixelwise metrics."
+}
